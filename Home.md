@@ -48,7 +48,7 @@
 - Einstellungen: Name, Schriftfarbe, Sichtbarkeit (Rollen-basiert), Größe (Höhe/Breite).
 - Mit Panelen und Widgets füllen
 
-### Query-Konfiguration
+### Query-Konfiguration in Komponenten
 **Datenquelle zuweisen**:
 - Sensordaten über die Plattform an Widgets binden.
 - Daten dynamisch visualisieren (z. B. Diagramme, Karten)
@@ -85,11 +85,23 @@
     - [Neukonfiguration eines leeren Dashboards](#neukonfiguration-eines-leeren-dashboards)
     - [Erstellen von Widgets](#erstellen-von-widgets)
     - [Konfiguration von Komponenten](#konfiguration-von-komponenten)
-        - [Slider konfigurieren](#slider-konfigurieren)
-        - [Diagramme konfigurieren](#diagramme-konfigurieren)
-        - [Karten konfigurieren](#karten-konfigurieren)
-        - [iFrames konfigurieren](#iframes-konfigurieren)
-        - [Bilder konfigurieren](#bilder-konfigurieren)
+        - [Tab Konfiguration](#tab-konfiguration-ausfüllen)
+          - [Informationskomponente I: **Text**](#Informationskomponente-I-konfigurieren)
+          - [Informationskomponente II: **Icon mit Link**](#Informationskomponente-II-konfigurieren)
+          - [Diagrammkomponente I: **180° Diagramm oder 360° Diagramm**](#Diagrammkomponente-I-konfigurieren)
+          - [Diagrammkomponente II: **Stageable Chart**](#Diagrammkomponente-II-konfigurieren)
+          - [Diagrammkomponente III: **Pie Chart**](#Diagrammkomponente-III-konfigurieren)
+          - [Diagrammkomponente IV: **Line Chart und Bar Chart**](#Diagrammkomponente-IV-konfigurieren)
+          - [Diagrammkomponente V: **Messungen**](#Diagrammkomponente-V-konfigurieren)
+          - [Sliderkomponente I: **farbiger Slider**](#Sliderkomponente-I-konfigurieren)
+          - [Sliderkomponente II: **Slider Übersicht**](#Sliderkomponente-II-konfigurieren)
+          - [**Kartenkomponente**](#Kartenkomponente-konfigurieren)
+          - [**Wetterwarnungen**](#Wetterwarnungen-konfigurieren)
+          - [**Kombinierte Komponenten**](#Kombinierte-Komponenten-konfigurieren)
+          - [**Wertkomponente**](#Wertkomponente-konfigurieren)
+          - [**iFrame - Komponente**](#iFrame---Komponente-konfigurieren)
+          - [**Bildkomponente**](#Bildkomponente-konfigurieren)
+        - [Query Konfiguration](#Query-Konfiguration)
     - [Kopieren von Widgets](#kopieren-von-widgets)
     - [Erstellen von Dashboardseiten](#erstellen-von-dashboardseiten)
     - [Zusammenführen von Dashboardseiten in einem Menü](#zusammenführen-von-dashboardseiten-in-einem-menü)
@@ -145,6 +157,7 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 ## Globale Einstellungen – allgemeines CI-Design
 
 ### Einstellung des allgemeinen Layouts
+
 **Einstellung**
 
 ![image](https://github.com/user-attachments/assets/3ac3427d-d5c1-48a3-90a4-04404612628d) 
@@ -223,123 +236,443 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 - Komponenten wie Diagramme, Slider und Karten können individuell angepasst werden.
 
 | Komponente: Informationen     |                          |
-|-------------------------------|--------------------------|
+|---------------------|-----------------|
 | Subkomponente                 | Styling                  |
-|-------------------------------|--------------------------|
 | Text                          | ![image](https://github.com/user-attachments/assets/be47f6c6-6703-4a8a-84f3-c50344fdcf87) |
 | Text mit Icon                 | ![image](https://github.com/user-attachments/assets/592d48e9-7ba0-44e4-ad21-0d6187a3f06f) |
 | Komponente: Diagramme         |                          |
-|-------------------------------|--------------------------|
 | Subkomponente                 | Styling                  |
-|-------------------------------|--------------------------|
 | 180°- Chart                   | ![image](https://github.com/user-attachments/assets/fae36859-a6bc-4d3f-aef3-453042085c61) |
 | 360°- Chart                   | ![image](https://github.com/user-attachments/assets/6444f4fd-036e-4cff-8e31-6dde8c8dc283) |
 | Stageable - Chart                   | ![image](https://github.com/user-attachments/assets/e4cf7fc8-d82c-4db8-ad35-003bd850e6f7) |
-
+| Linien - Chart                   | ![image](https://github.com/user-attachments/assets/f2b1f9e8-d744-4395-bd17-cc8782285ca8) |
+| Balken - Chart                   | ![image](https://github.com/user-attachments/assets/b913aaac-16e9-43af-92ae-3b23a9e0994b) |
+| Pie - Chart                   | ![image](https://github.com/user-attachments/assets/459c8359-2a25-473c-ad71-15e66f49534f) |
+| Measurement                   | ![image](https://github.com/user-attachments/assets/eee7fcaf-65b9-4123-a9ab-be4add8b6b24) |
+| Komponente: Slider     |                          |
+| Subkomponente                 | Styling                  |
+| Farbiger Slider                   | ![image](https://github.com/user-attachments/assets/26d1fce0-0ccd-4856-a27e-ae77c1bd08fd) |
+| Komponente: Wetterwarnungen     |                          |
+| Subkomponente                 | Styling                  |
+| Wetterwarnungen                   | ![image](https://github.com/user-attachments/assets/c8c94b30-8f66-4bda-b07e-e3e42093a0cb) |
+| Komponente: Wert     |                          |
+| Subkomponente                 | Styling                  |
+| Wert                   | ![image](https://github.com/user-attachments/assets/c8c94b30-8f66-4bda-b07e-e3e42093a0cb) |
 
 - Änderungen können in der Vorschau überprüft werden.
 
 ### Styling der allgemeinen Logos
+
+**Einstellung**
+
+![image](https://github.com/user-attachments/assets/a97686bb-d066-43bf-a706-09cfb502d024) 
+
+**Anzeige**
+
+![image](https://github.com/user-attachments/assets/ebf3c994-67ca-4f0f-a5ab-fc016b861f87)
+
 - Im Menü in der Management View auf **„Farbgestaltung“** klicken.
 - Den Tab **„Logo“** auswählen.
+- Es gibt die Möglichkeit ein Header Logo und/oder ein Menü bzw. Sidebar-Logo anzuzeigen. 
 - Anpassbare Bereiche:
-  - Header-Logo
-  - Menü- und Sidebar-Logos
+16. Header-Logo
+17.  Menü- und Sidebar-Logos
 
 ### Styling der allgemeinen Schriftarten
+
+![image](https://github.com/user-attachments/assets/b3cb29ef-9f01-4fef-a20a-1088f408f273)
+
 - Im Menü in der Management View auf **„Farbgestaltung“** klicken.
 - Den Tab **„Schriftarten“** auswählen.
 - Anpassbare Bereiche:
-  - Schriftfamilien (z. B. Helvetica, Arial, Times New Roman)
-  - Schriftfarben für Header, Menü und Widgets
+  - Schriftfamilien, verfügbar ist: Helvetica, Arial, Verdana, Tahoma, Grill Sans, Times New Roman, Georgia, Palatino, Courier, Lucida, Monaco
+  - •	Schriftfarben für: Kopfzeile bzw. Header, Menü, Dashboard, Panel, Widget, Allgemein
 
 ---
 
 ## Dashboards anlegen und konfigurieren
 
 ### Neukonfiguration eines leeren Dashboards
-- Im Menü in der Management View auf **„Widgets“** klicken.
-- **„Neu erstellen“** wählen und Widget konfigurieren:
-  - Name des Widgets
-  - Individualisierung der Schriftfarbe mit HEX- und RGB-Werten
-  - Sichtbarkeit (rollenbasiert) und Größe (Höhe/Breite)
-
 ### Erstellen von Widgets
-- Im Menü in der Management View auf **„Widgets“** klicken.
-- Oben rechts auf **„Neu erstellen“** klicken und die folgenden Einstellungen vornehmen:
-  - Name des Widgets
-  - Schriftfarbe, Rahmen, Größe und Sichtbarkeit
-  - Komponententyp auswählen und konfigurieren (z. B. Text, Diagramm, Karte)
+
+- Im Menü auf **„Widgets“** klicken.
+
+![image](https://github.com/user-attachments/assets/f2642e03-5fda-4298-868d-4b3da817b574)
+
+- Oben rechts **„Neu erstellen“** wählen und Widget konfigurieren:
+
+![image](https://github.com/user-attachments/assets/13e64e80-9645-4a35-91c5-50148da98551)
+
+#### **Allgemeine Informationen** ausfüllen
+
+![image](https://github.com/user-attachments/assets/aaa20a00-0bdb-4d74-bb30-d8f681ebf1cf)
+
+- Name des Widgets
+- Individualisierung der Schriftfarbe mit HEX- und RGB-Werten
+- Möglichkeit, den Widgetnamen anzeigen oder nicht Anzeigen über das Setzen des entsprechenden Hakens
+- Möglichkeit, Beschreibungen einzufügen: Nicht sichtbar im erstellten Dashboard. Sie ist lediglich relevant für Kommentare und Beschreibungen des Erstellers in der Verwaltungsansicht im Widget Wizzard
+- Name für die Subheadline
+- Größeneinstellung der Widgetkachel
+  * Höhe: Beliebig einstellbar, ausgenommen für Diagrammkomponenten. Diese haben einen Mindestwert von 400
+  * Breite: Mögliche Breiten sind 1/3, 1/2 , 2/3, 3/3
+- Sichtbarkeit (rollenbasiert) und Größe (Höhe/Breite)
+- Möglichkeit des Setzens von Icons
 
 ### Konfiguration von Komponenten
+#### **Tab Konfiguration** ausfüllen
+In Bereich "Tab Konfiguration" den Komponententyp auswählen und konfigurieren
+- Es wird die gewünschte Komponente über das Dropdown Menü ausgewählt
+- Bei Komponenten mit unterschiedlichen Typen (vorher Subkomponente) wird der Typ ebenfalls über ein weiteres Dropdown Menü ausgewählt
+- Die erstellte Konfiguration kann in der Vorschau rechts in der Kachel geprüft werden
 
-#### Slider konfigurieren
-- Tab **„Komponente“** auswählen.
-- Komponente **„Slider“** hinzufügen:
+#### Informationskomponente I konfigurieren
+![image](https://github.com/user-attachments/assets/31ac382a-0962-4036-a3c9-d5002c1c8b1b)
+
+- Komponente **„Informationen“** auswählen.
+- Typ **„Text“** hinzufügen:
+  Es sind die Grundlegenden Textbearbeitungsfunktionalitäten verfügbar
+  * Dick - Bold, Kursiv - Italic und Unterstrichen - underlined
+  * Aufzählungen als Zahl und Punkt
+  * Größenformate
+  * Hinterlegen von Hyperlinks
+  * Schriftfarbe
+  * Farbe Schriftmarker
+  * Zentrierung
+- Im Anschluss speichern
+
+#### Informationskomponente II konfigurieren
+![image](https://github.com/user-attachments/assets/2aa3e575-04e6-4631-a688-b0586ed6f2ba)
+
+- Komponente **„Informationen“** auswählen.
+- Typ **„Icon mit Link“** hinzufügen:
+  * Auswahl eines Icons
+  * Auswahl der Farbe des Icons
+  * Text für die Iconbeschriftung mit den oben genannten Textbearbeitungsoptionen
+  * URL-Bereich für das Hinterlegen der Verlinkung 
+- Im Anschluss speichern
+
+#### Diagrammkomponente I konfigurieren
+![image](https://github.com/user-attachments/assets/0d9bda1f-9e53-4886-8439-33c27ec057b8)
+
+- Komponente **„Diagramm** auswählen.
+- Typ **„180° Diagramm oder 360° Diagramm“** hinzufügen:
   - Minimalwert und Maximalwert festlegen.
-  - Einheit einstellen (z. B. % oder °C).
-  - Statische Schwellwerte definieren mit zugehörigen Farben (HEX & RGB).
-  - Icons und interpretative Texte zu Schwellwerten zuordnen.
-  - Vorschau prüfen und speichern.
+  - Einheit eintragen
+  - Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+- Das 180° Diagramm und das 360° Diagramm benötigen eine Query Konfiguration
+- Im Anschluss speichern
 
-#### Diagramme konfigurieren
-- Diagrammtypen:
-  - **180°-/360°-Diagramme:**
-    - Min-/Max-Werte und Einheit festlegen.
-    - Optional: Grenzwertlinien hinzufügen.
-  - **Linien-/Balkendiagramme:**
-    - X-/Y-Achsenbeschriftungen einstellen.
-    - Filter und Zoom aktivieren.
-    - Optional: Legenden hinzufügen und Position wählen.
-  - **Kuchendiagramme:**
-    - Farben und Beschriftungen anpassen.
-    - Stufen und Werte definieren.
-  - Änderungen speichern.
+#### Diagrammkomponente II konfigurieren
+![image](https://github.com/user-attachments/assets/f33503a7-b95f-4d5d-a28e-db156a9cef77)
 
-#### Karten konfigurieren
-- Tab **„Komponente“** auswählen.
-- Komponente **„Karte“** hinzufügen:
-  - Kartentypen: Pin, geometrische Formen, Heatmaps.
-  - Optionen:
-    - Pop-ups, Zoom- und Scrollfunktionen aktivieren.
-    - Filter und Legenden hinzufügen.
-  - Farben und Icons für Pins festlegen.
-  - Standard-Zoom und Anfangskoordinaten (Latitude/Longitude) definieren.
-  - Änderungen speichern.
+- Komponente **„Diagramm** auswählen.
+- Typ **„Stageable Chart“** hinzufügen:
+  - Minimalwert und Maximalwert festlegen.
+  - Einheit eintragen
+  - Festlegung der „Number of Tiles“ bzw. Anzahl der Felder. Die Anzahl der Felder bestimmt die Stufenwerte, somit auch die Stufenwerte. Es ist zu empfehlen, dass der Anzahl der Felder ein Teiler des Min. & Max Intervalls ist. So werden Dezimalstellen vermieden. 
+  - Es können die Farben (HEX & RGB) der der Stufe und ihre Werte in den Statischen Werten hinterlegt werden.
+  - Den Zahlen und Farben können Interpretative Texte und Icons zugeordnet werden. Diese werden über „Markierungen statische Werte“ definiert. Hier können auch die Farben (HEX & RGB) der Texte und Icons sind individualisierbar. 
+  - Über das „Plus“ werden Werte (statisch oder Markierungen) erweitert und über das „Minus“ wieder entfernt. 
+  - Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+- Der Stageable Chart benötigt eine Query Konfiguration
+- Im Anschluss speichern
 
-#### iFrames konfigurieren
-- Tab **„Komponente“** auswählen.
-- Komponente **„iFrame“** hinzufügen:
-  - URL der externen Webseite eintragen.
-  - Aktualisierungsintervall definieren (falls erforderlich).
-  - Vorschau prüfen und speichern.
+#### Diagrammkomponente III konfigurieren
+![image](https://github.com/user-attachments/assets/4696f32f-ec59-46e6-a613-c68cfc67c0a0)
 
-#### Bilder konfigurieren
-- Tab **„Komponente“** auswählen.
-- Komponente **„Bild“** hinzufügen:
-  - URL oder Datei-Upload.
-  - Optional: Bild als Button mit Verlinkung einrichten.
-  - Vorschau prüfen und speichern.
+- Komponente **„Diagramm** auswählen.
+- Typ **„Kuchendiagramm“** oder **"Pie Chart"** hinzufügen:
+  - Alle Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+  - Der Stageable Chart benötigt eine Query Konfiguration
+- Im Anschluss speichern
+
+#### Diagrammkomponente IV konfigurieren
+![image](https://github.com/user-attachments/assets/7dc2d52b-a118-4c04-8ea7-419fe95cbea7)
+
+oder
+
+![image](https://github.com/user-attachments/assets/8c884b88-0585-45ab-aaa6-edd63486be25)
+
+- Komponente **„Diagramm** auswählen.
+- Typ **„Liniendiagramm und Balkendiagramm“** oder **"Line Chart und Bar Chart"** hinzufügen:
+  * Festlegung der X-Achsenbeschriftung
+  * Festlegung der Y-Achsenbeschriftung
+  * Möglichkeit der Aktivierung einer Legende über das Setzen des entsprechenden Hakens. Die Position kann „Top“ oder „Left“ ausgewählt werden
+  * Möglichkeit der Aktivierung eines Filters über das Setzen des entsprechenden Hakens. Der Filter zieht sich seine Elemente aus den Sensorattributen. Diese werden in der Query Konfiguration ausgewählt.
+  * Möglichkeit der Aktivierung eines Zooms über das Setzen des entsprechenden Hakens.
+  * LINIENDIAGRAMM: Möglichkeit der Umstellung der Linien zu einem Stufengraphen durch das Setzen des entsprechenden Hakens. 
+  * BALKENDIAGRAMM: Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens. 
+  * Es können Grenzwertlinien als statische Werte hinzugefügt werden. Deren Farben (HEX & RGB) sind individualisierbar.
+  * Über das „Plus“ werden statische Werte erweitert und über das „Minus“ wieder entfernt. 
+  * Das Linien- und Balkendiagramm benötigen eine Query Konfiguration
+  * Im Anschluss speichern
+
+#### Diagrammkomponente V konfigurieren
+![image](https://github.com/user-attachments/assets/993d46f7-6f26-4496-a0fc-189bda0afb62)
+
+- Komponente **„Diagramm** auswählen.
+- Typ **„Messungen“** hinzufügen:
+  * Festlegung der Einheit
+  * Festlegung des Warnungslimits
+  * Festlegung des Alarmlimits
+  * Festlegung der Maximum Werte
+  * Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+  * Das Diagramm „Messungen“ benötigt eine Query Konfiguration
+- Im Anschluss speichern
+
+#### Sliderkomponente I konfigurieren
+![image](https://github.com/user-attachments/assets/a4c81c48-bd2b-4193-b04b-113f50680663)
+
+- Komponente **„Diagramm** auswählen.
+- Typ **„farbiger Slider“** hinzufügen:
+  - Minimalwert und Maximalwert festlegen.
+  - Festlegung der Einheit
+  - Es können Statische Schwellwerte bestimmt werden. Für diese werden ebenfalls das Minimum und Maximum des Schwellintervalls definiert und mit einem Icon versehen. Diese erhalten ebenfalls ein Label. 
+  - Es können die Farben (HEX & RGB) der der Label und die Schwellintervalle in den Statischen Werten hinterlegt werden.
+  - Den Zahlen und Farben können Interpretative Texte und Icons zugeordnet werden. So werden gemessene Daten, den vorher gesetzte, statische Schwellwerten zugeordnet. Diese werden über „Markierungen statische Werte“ definiert. Hier können auch die Farben (HEX & RGB) der Texte und Icons sind individualisierbar. Durch das eingetragene Value können die Icons in der Vorschau positioniert werden. Das Label erhält im Weiteren ihr Attribut. Diese können gleich sein oder Leer gelassen werden
+  - Über das „Plus“ werden Werte (statisch oder Markierungen) erweitert und über das „Minus“ wieder entfernt. 
+  - Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+  - Der Slider benötigt eine Query Konfiguration
+- Im Anschluss speichern
+
+#### Sliderkomponente II konfigurieren
+![image](https://github.com/user-attachments/assets/b7699860-7214-4d08-a5bf-9cf0035d9b98)
+
+- Komponente **„Diagramm** auswählen.
+- Typ **„Slider Übersicht“** hinzufügen:
+  - Für diesen Komponententypen muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die richtigen dynamischen Attribute gesetzt werden. Diese sind:
+  * Aktuelle Auslastung
+  * Maximale Auslastung
+- Im Anschluss speichern
+
+#### Kartenkomponente konfigurieren
+![image](https://github.com/user-attachments/assets/7d864c00-7ff2-4e25-bcfd-c15ff19a6fe0)
+
+![image](https://github.com/user-attachments/assets/82e7d7d9-073c-4578-8344-09ad63c11802)
+
+- Komponente **„Karte"** auswählen.
+- Karten Typ: **"Kombinierte Karte": 
+  - Diese Komponente fügt zwei Karten (Sensorgruppen) in einer Karte zusammen. Die erstellten Seitenbannereinstellungen der Ursprungskarte werden übernommen. Die kominierte Karte filtert nach den Ursprungskarten, somit Sensorgruppen. 
+- Karten Typ **„Pin“** hinzufügen:
+  -Der Karte benötigt in jedem Konfigurationsgrad eine Query Konfiguration.
+- Mit dem Setzen des entsprechenden Hakens können Popups (Seitenbanner), Scrollfunktionen, Zoomfunktionen, Filter und Legende auf der Karte aktiviert werden.
+  * Setzen des dynamisch einfahrenden Seitenbanners
+    * Für diese Teilkonfiguration muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die richtigen dynamischen Attribute 
+    * für die Komponenten auf dem Seitenbanner gesetzt werden. 
+    * Auswahl der Komponente, die auf dem Seitenbanner angezeigt wird. Jede Komponente wird in reduzierter Form angelegt. Es gibt eine reduzierte Auswahl an Komponenten. 
+    * Über das „Plus“ werden Komponenten erweitert und über das „Minus“ wieder entfernt. 
+  * Setzen eines Filters
+    * Für diese Teilkonfiguration muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die richtigen dynamischen Attribute für den Filter gesetzt werden. 
+  * Setzen einer Legende
+    * Auf der Legende erscheinen die Pins. Idealerweise haben die Pins auf der Karte und die Pins in der Legende die gleiche Farbe (HEX & RGB) und das gleiche Icon. Beides kann im Dashboard individualisiert werden.
+    * Möglichkeit der Aktivierung eines Filters über das Setzen des entsprechenden Hakens. Der Filter zieht sich seine 
+    * Über das „Plus“ werden Elemente der Legende erweitert und über das „Minus“ wieder entfernt. 
+    * In der Legende kann ein Haftungsausschluss hinterlegt werden
+- Anzeigemodi für Pins
+Es ist möglich auszuwählen „Nur Pin“, „Nur geometrische Form“, „Kombinierter Pin und geometrische Form“
+  * Der Pin gibt die Position klar wieder und die geometrische Form erzeugt die schwellenwertabhängig eingefärbten Raster der Heat Map.
+  * Als geometrische Form können ausgewählt werden: Quadrat, Rechteck, Kreis, Hexagon
+  * Die Größe der geometrischen Form wird über „Formgröße“ eingestellt
+  * Die Formfarbe kann auf einen Farbton eingefärbt werden, um Bereich zu markieren. Mit dem Setzen des entsprechenden Hakens kann die Form eine sensorwertabhängige Farbe erhalten. Hierfür wird bei der Einstellung erst das Attribut ausgewählt und die statischen Werte, wie bereits beschreiben, gesetzt. 
+  * Für die Pins werden unter „Marker Optionen“ die Grundfarbe und die aktive Farbe ausgewählt. Anschließend wird ein Icon ausgewählt und mit einer Farbe (HEX & RGB) versehen. 
+- Kartenstyles
+  * Standardmäßig wird die Leaflet Ansicht von Open Street Map eingesetzt
+  * Es besteht die Option WMS Layer URL und die das direkte WMS Layer über die Datenplattform einzubinden
+- Zoomoptionen
+Für die Kartenansicht definiert werden
+  * Maximaler Zoom
+  * Minimaler Zoom
+  * Standard Zoom
+  * Latitude
+  * Longitude
+- Im Anschluss speichern
+
+#### Wetterwarnungen konfigurieren
+![image](https://github.com/user-attachments/assets/4e82be76-149e-4687-b0ed-98a3efa75a81)
+
+- Komponente **Wetterwarnungen** auswählen.
+- Für diesen Komponententypen muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die Warnungen und Hinweise über die Plattform geladen werden 
+- Alle Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+- Im Anschluss speichern
+
+#### Kombinierte Komponenten konfigurieren
+![image](https://github.com/user-attachments/assets/e1f37cb0-44e6-4dd3-b89f-d210e132a3d7)
+
+- Komponente **Kombinierte Komponente** auswählen.
+- Dieser Komponententyp soll zwei bereits bestehende/erstellte Widgets übereinander anordnen
+- Diese können bei „Widget für obere Position“ und „Widget für untere Position“ ausgewählt werden
+- Im Anschluss speichern
+
+#### Wertkomponente konfigurieren
+![image](https://github.com/user-attachments/assets/b23bb55e-57dc-4729-bf5a-742363b25ec9)
+
+- Komponente **Wert** auswählen.
+- Festlegung der Einheit
+- Festlegung der angezeigten Dezimalstelle
+- Es können Statische Schwellwerte bestimmt werden. Es wird eine Farbe (HEX & RGB) für das optionale Label festgelegt.
+- Den Zahlen und Farben können Interpretative Texte und Icons zugeordnet werden. So werden gemessene Daten, den vorher gesetzte, statische Schwellwerten zugeordnet. Diese werden über **„Markierungen statische Werte“** definiert. Hier können auch die Farben (HEX & RGB) der Texte und Icons sind individualisierbar. Durch das eingetragene Value können den Messwerten eine schwellwertabhänge Farbe und Icon zugeordnet werden. Diese können gleich sein oder Leer gelassen werden
+- Über das **„Plus“** werden Werte (statisch oder Markierungen) erweitert und über das „Minus“ wieder entfernt. 
+- Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+- Die Wertkomponente benötigt eine Query Konfiguration
+- Im Anschluss speichern
+
+#### iFrame - Komponente konfigurieren
+![image](https://github.com/user-attachments/assets/6bea02c5-2579-49c9-b3bf-d13797d4a0c2)
+
+- Komponente **iFrame** auswählen.
+- Dieser Komponententyp soll eine andere Webseite in das Widget einbetten, welches innerhalb des Widgets bedient werden kann 
+- Diese kann über ihr URL eingetragen werden
+- Im Anschluss speichern
+
+#### Bildkomponente konfigurieren
+![image](https://github.com/user-attachments/assets/7305a475-839c-4bd7-ae7e-90e5f42de553)
+
+- Komponente **Bild** auswählen.
+- Bilder können über ihre URL oder das Hochladen einer Datei hinterlegt werden
+- Es ist möglich eine Aktualisierungsintervall in Sekunden für die URL zu hinterlegen. Hierfür muss das entsprechende Haken gesetzt werden.
+- Es ist möglich ein Jump-Bild durch das Setzen des entsprechenden Hakens zu aktivieren. Dabei wird das Bild mit einem Button versehen. So agiert das Bild als anklickbares „Button-Element“
+- Im Anschluss speichern
+
+### Query Konfiguration
+Bei der Query Konfiguration wird ein „Sensor“ oder sonstige Datenquellen über die Plattform einem Widget zugeordnet. Somit werden die oben beschriebenen Komponenten mit Daten gefüllt und können in der eingestellten Konfiguration die Daten visualisieren. Die Datenplattform wurde bereit in Kapitel XX angebunden. 
+
+![image](https://github.com/user-attachments/assets/5f87aea8-72c5-4023-b70c-96eaf6c80fd4)
+
+![image](https://github.com/user-attachments/assets/48c14595-40d3-474b-92d4-188fad52bc9a)
+
+- Auswahl der Datenquelle über ein Dropdown Menü. Mögliche Datenquellen wurden bereits in Kapitel XX angebunden und füllen das Dropdown. 
+- Einstellen des Aktualisierungsintervalls
+- **"Fiware-Service-Pfad"** ist voreingestellt. Nicht verändern.
+- Auswahl der **"Fiware Services"**. Diese sind in der ausgewählten Datenplattform erstellt und werden aus dieser gefüllt.
+- Auswahl der **"Fiware Typen"**. Diese sind in dem ausgewählten Fiware-Service erstellt und werden aus dieser gefüllt.
+- Auswahl der **"Entäts-ID/Source"**. Diese sind in dem ausgewählten Fiware-Typen erstellt und werden aus dieser gefüllt.
+- Auswahl des **"Attributs"**. Diese sind in dem ausgewählten Entitäts-ID/Sources erstellt und werden aus dieser gefüllt.
+- Falls die oben genannten Dropdowns nicht automatisch laden, wird das „Refresh-Symbol“ recht gekicktt
+- Ein **"Report Theshold Exceeding"** kann mit dem Setzen des entsprechenden Hakens aktiviert werden.
+•	Reportnamen einstellen
+•	Auslösenden Sensorwert einstellen
+•	Trigger aus dem Dropdown auswählen. Möglich sind: **exceeding, falls below, equals**
+•	E-Mailadresse hinterlegen
+•	Email Text erstellen
 
 ### Kopieren von Widgets
-- In der Widgetliste kann für das gewünschte Widget auf das **Kopier-Symbol** geklickt werden.
-- Alle Einstellungen, außer die Datenquelle, werden übernommen.
+![image](https://github.com/user-attachments/assets/9552c3fc-9887-41f3-a365-f9a0aa5dda93)
+
+- In der Widgetliste kann für das gewünschte Widget ganz rechts das **"Copy-Symbol"** in Grün gedrückt werden. Dies erzeugt das gleiche Widget mit voreingestellten Konfigurationen für: 
+  * Allgemeine Informationen 
+  * Tab Konfiguration
+  * Query Konfiguration
+- Das neue Widget wird mit dem Zusatz „…(Copy)“ gekennzeichnet. 
+- Auf diese Weise muss lediglich die Query Konfiguration für eine neue Darstellung angepasst werden.
 
 ### Erstellen von Dashboardseiten
+![image](https://github.com/user-attachments/assets/42ab9df1-a67d-420e-9180-b6420f37ef22)
+
 - Im Menü in der Management View auf **„Dashboardseiten“** klicken.
-- Oben rechts auf **„Neu erstellen“** klicken und folgende Angaben machen:
-  - Name, Schriftfarbe und URL-Zusatz
-  - Sichtbarkeit (rollenbasiert)
-  - Panels hinzufügen und Widgets zuordnen
+![image](https://github.com/user-attachments/assets/1529a4df-8eb9-4f6e-9e5e-d59af9984077)
+
+- Oben rechts auf **„Neu erstellen“** klicken.
+![image](https://github.com/user-attachments/assets/1a60db03-6c18-4daf-91d2-315137e89c0e)
+
+- Folgende Angaben eintragen (rechte Seite): 
+  * Name der Dashboardseite. Einmal gesetzt erscheint diese in der späteren Menüstruktur, Auf der Dashboardseite als Titel und im Header
+  * Schriftfarbe (HEX & RGB) des Namens
+  * URL-Zusatz über die die Dashboardseite im Nachgang zu erreichen ist. 
+  * Einstellen des Sichtbarkeit und Auswahl der entsprechenden, vordefinierten Rolle (Lese- und Schreibrechte), falls eine geschützte Ansicht gewählt wird. 
+  * Auswahl des Types: Möglich sind Allgemein und Karte. Bei der Auswahl einer allgemeinen Seite werden die weiteren Schritte ausgeführt. Bei der Auswahl der Karte wird lediglich das bereits erstellt Kartenwidget ins Dropdownmenü gezogen.
+  * Auswahl des Icons, der links neben dem Namen in der gleichen Farbe erscheint. 
+  * Möglichkeit einen Datenexportbutton zu aktivieren, über das Setzen des entsprechenden Hakens
+  * Bei dem Typen „Karte“ nur noch auf Speichern drücken. 
+
+- Aufbau der Dashboardseite (linke Seite)
+![image](https://github.com/user-attachments/assets/e52809cf-ca9a-44c1-8b0c-200a2319a17e)
+
+  * Klicken auf **"Panel hinzufügen"**
+![image](https://github.com/user-attachments/assets/e2c595e9-0dc3-488e-98e3-090c36331753)
+
+  * Panelnamen eintragen
+  * Farbe (HEX & RGB) des Panelnamens einstellen 
+  * Panelbreite einstellen. Möglich sind: 1/3, ½, 2/3, 3/3
+  * Icon auswählen, dass neben dem Namen in der gleichen Farbe erscheint. 
+  * Möglichkeit eine Infonachricht zu hinterlegen, die dauerhaft unten im Panel angezeigt wird
+  * Möglichkeit eine Kachel mit allgemeinen Informationen zu aktivieren durch das Setzen des entsprechenden Hakens. Auf dem Panel rechts erscheint ein i Symbol, welches angeklickt werden kann. Es öffnet sich die Kachel mit der eingestellten Info.
+  * Möglichkeit einen Jumpoff-Button zu generieren, mit dem Setzen des entsprechenden Hakens. Es wird eine Buttonbeschreibung eingefügt, ein Icon ausgewählt und die URL zum Absprungziel festgelegt.
+  * Auswahl, ob für den Jumoff ein neuer Tab eröffnet, wird durch das Setzen des entsprechenden Hakens. 
+  * Über Pfeilsymbole können die Panele auf der Dashboardseite verschoben und angeordnet werden.
+
+- Füllen der Panele mit Widgets
+![image](https://github.com/user-attachments/assets/9c196e04-a891-4295-bbfb-be93338a5239)
+
+In das erstellte Panel können über „+Widget hinzufügen“ ein bereits erstelltes Widget in das Panel gesetzt werden. Die Größeneinstellung des Widgets erfolgte bereit bei dessen Erstellung. Über Pfeilsymbole können die Widgets im Panel verschoben und angeordnet werden. Im Anschluss speichern. 
+
+- Unerwünschte Dashboadseiten werden über das **„Mülleimer-Symbol“** gelöscht. 
 
 ### Zusammenführen von Dashboardseiten in einem Menü
+![image](https://github.com/user-attachments/assets/4bcf7d49-e478-4bcf-83bf-e6d8c6c63c70)
+
 - Im Menü in der Management View auf **„Menü“** klicken.
-- Menüelemente können verschoben, gelöscht oder gruppiert werden.
-- Gruppen können mit Farben, Icons und URLs versehen werden.
+
+![image](https://github.com/user-attachments/assets/3bb01fae-8da7-4f74-b705-819af1e34b54)
+
+- Menüelemente können verschoben (Pfeilsymbol) oder gelöscht (Mülleimersymbol).
+
+![image](https://github.com/user-attachments/assets/0b7844cd-c755-452d-bbfd-b2276af3a2ad)
+
+- Zunächst wird der „Elementtyp ausgewählt. Möglich sind „Dashboardseite“ und „Gruppe“
+
+**Dashboardseite**
+- Es wird über das Dropdown die bereits erstellte Seite ausgewählt
+- Rechts haben wir die Möglichkeit die Seite direkt zu bearbeiten. 
+- Die Menüschriftfarbe (HEX & RGB) kann eingestellt werden
+
+**Gruppe**
+- Die Gruppe erhält einen Namen
+- Der Schriftfarbe (HEX & RGB) kann eingestellt werden. 
+- Der Gruppe wird eine URL zugeordnet
+- Möglichkeit ein Icon auszuwählen, das neben dem Gruppennamen erscheint.
+- Möglichkeit eine Hoverfarbe (HEX & RGB) zu setzen
+- Die Hoverfarbe kann im einen Farbverlauf umgewandelt werden, durch das setzen des entsprechenden Hakens 
+
+- Änderungen werden automatisch gespeichert
+
+- Über den Bereich „Anzeigen“ im Menü der Managementview erfolgt eine direkte Weiterleitung zum erstellten Dashboard. 
+- Über den Bereich „Support“ erscheint ein Kontaktformular, welches eine direkte Kommunikation gewährleistet. 
+
 
 ### Bearbeiten bestehender Elemente
 - Nach Aktivierung des **„Bearbeiten“-Modus** können Elemente direkt angepasst werden.
 - Änderungen werden automatisch gespeichert.
+
+---
+
+## Kopieren bestehender Dashboardseiten
+![image](https://github.com/user-attachments/assets/002bd5c3-ec02-4bf9-8c5d-6d76d7aef91f)
+
+In der Liste Dashboardseiten kann für die gewünschte Dashboardseite ganz rechts des Copy-Symbols in Grün gedrückt werden. 
+Dies erzeugt die gleiche Dashboardseite mit den voreingestellten Konfigurationen für
+- Allgemeine Informationen
+- Layout: Panele, Widgets etc. 
+- Alle Widgets auf dieser Seite werden in der Widgetliste kopiert.
+ 
+Die neue Dashboarseite und die neuen Widgets werden mit dem Zusatz „…(Copy)“ gekennzeichnet. 
+Auf diese Weise müssen lediglich einzelne Elemente angepasst werden.
+
+Am Ende speichern.
+
+---
+
+## Bearbeiten bestehender Elemente
+Bestehende Elemente können direkt in der Dashboardansicht bearbeitet werden. 
+![image](https://github.com/user-attachments/assets/19907f4d-f1e3-4e97-be9e-8b998d22bf73)
+
+- Als Admin Einloggen
+- Oben rechts den Slider „Bearbeiten“ Aktivieren. 
+
+![image](https://github.com/user-attachments/assets/48b8d316-54b9-4aa7-8828-f7a5991ff44e)
+
+Es erscheinen Stiftbuttons zum Bearbeiten der einzelnen Elemente, neben den Titeln.
+
+Durch das Anklicken dieser wird man automatisch in das Bearbeitungsfenster von Dashbaordseiten und Widgets weitergeteilt. Der Nutzende spart sich alle Schritte über die Managementview. 
 
 ---
 
