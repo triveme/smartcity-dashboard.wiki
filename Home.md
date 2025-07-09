@@ -717,5 +717,5 @@ Um die Anforderungen der Barrierefreiheit gemäß BITV NRW zu erfüllen, sollten
 
 ## Kontakt
 
-**Alexander Süssemilch**  
-E-Mail: [alexander.suessemilch@edag.com](mailto:alexander.suessemilch@edag.com)
+**Sinem Atilgan**  
+E-Mail: [sinem.atilgan@edag.com](mailto:sinem.atilgan@edag.com)
