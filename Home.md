@@ -165,7 +165,7 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 
 **Einstellung**
 
-![image](https://github.com/user-attachments/assets/3ac3427d-d5c1-48a3-90a4-04404612628d) 
+![image](https://github.com/user-attachments/assets/e1d67b2f-f6ae-4ade-b127-2d257b4f50c5) 
 
 **Anzeige**
 
@@ -181,6 +181,9 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 5. Menü Hintergrundfarbe
 6. Scrollleiste Farbe
 7. Scrollleiste Hintergrundfarbe
+
+Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„HEX“** und **„RGB“** - Werten eingestellt. 
+Über die Aktivierung des Hakens **„Infobuttons anzeigen“** wird entschieden, ob Schaltflächen in rechts, oben an den Panelen in der mobilen Ansicht angezeigt werden, oder nicht angezeigt werden. 
 
 ### Styling des allgemeinen Dashboards
 
