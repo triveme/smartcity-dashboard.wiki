@@ -128,29 +128,34 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 - Bei Bedarf auf **"registrieren"** oder **"register"** klicken.
 
 ### Datenanbindung
-![image](https://github.com/user-attachments/assets/c7ee5d8d-5bf1-4edf-81c1-65cf70ad1f66)
+![image](https://github.com/user-attachments/assets/eaaf898e-fd40-4a27-bf33-b5741d5785a5)
+- Oben rechts auf **„Admin“** klicken, um zum Adminbereich weitergeleitet zu werden. 
 
 - Im Menü oder in der Management View **„Datenanbindung“** auswählen.
-![image](https://github.com/user-attachments/assets/c27ef54c-f29f-496b-9ac4-9eeca07d420a)
+![image](https://github.com/user-attachments/assets/bbed158c-94ec-4cc5-8911-49a02bf173b8)
 
 - Optionen:
   1. Auf **„Neue erstellen“** klicken
   2. Auf das Symbol klicken für **„kopieren“** und somit eine bestehende Konfiguration kopieren, um die anzupassen
   3. In die eigene Plattform gehen, um diese zu erweitern oder anzupassen
 
-![image](https://github.com/user-attachments/assets/6c7062bd-af13-4331-9d60-1230174c3ddd)
+![image](https://github.com/user-attachments/assets/eb38ef1b-f7df-43ab-9f14-cf5ba7d93c9f)
 
 - Folgende Informationen eingeben:
   - Name, Type, Client ID, Client Secret, App User, App User Password, Auth URL, Live URL, Time Series URL, Collection/ Services
   - d.	Collections / Services wird mit jeder neuen Datenservice des Plattformanbieter erweitert. Das bedeutet, dass gegebenenfalls erneut ein Service reinkopiert werden muss. Diese Information stellt der Plattformanbieter bereit.
+  - Wenn alle Daten eingetragen wurden, muss auf **„speichern“** geklickt werden. 
+
 
 ---
 
 ## Einstellungen von Informationen, Impressum und Datenschutzerklärung
-![image](https://github.com/user-attachments/assets/04c43f93-f87d-491c-8db3-e1d6cddc87af) ![image](https://github.com/user-attachments/assets/ab437eae-7582-4c2b-b649-f65ae67c6944)
+![image](https://github.com/user-attachments/assets/35d2e384-1f89-47af-ac0f-63b3ac7dbca6)
 
 - Im Menü oder in der Management View auf **„Allgemein“** klicken.
 - URL für Informationen, Impressum und Datenschutzerklärung hinterlegen und speichern.
+- Es kann die Funktionalität **„Farbschema-Wechsel erlauben“** über das Kästchen aktiviert werden.
+- Im Header gibt es einen Info-button, der für übergeordnete Informationen genutzt werden kann. In dem Freitextfeld kann dieses eingetragen und formatiert werden. Wenn dieser befüllt wird und der Button im Header geklickt wird, erscheint eine Informationskachel, die diese Informationen enthält.
 
 ---
 
