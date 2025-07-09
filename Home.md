@@ -189,7 +189,7 @@ Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„
 
 **Einstellung**
 
-![image](https://github.com/user-attachments/assets/0ed02583-31b1-4198-8c37-d9d918fd5f25)
+![image](https://github.com/user-attachments/assets/fd4220e9-e799-4ae3-9791-34a17f5866ba)
 
 **Anzeige**
 
@@ -198,14 +198,16 @@ Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„
 - Im Menü in der Management View auf **„Farbgestaltung“** klicken.
 - Den Tab **„Dashboard“** auswählen.
 - Anpassbare Bereiche:
-8. Primäre Hintergrundfarben
+8. Primäre und sekundäre Hintergrundfarben
 9. Schriftgrößen der Headline
+
+Zusätzlich ist der **„Dashboard Informationstext“** in Schriftgröße und Schriftfarbe anpassbar.
 
 ### Styling der allgemeinen Panele
 
 **Einstellung**
 
-![image](https://github.com/user-attachments/assets/38eaf7dd-8a0f-4c4d-b7de-1c1da3a288bf)
+![image](https://github.com/user-attachments/assets/8a1b2292-358b-4a39-a9f0-d99f4ddf1bf2)
 
 **Anzeige**
 
@@ -218,11 +220,14 @@ Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„
 11. Rahmenfarben und Größen
 12. Schriftgrößen der Header
 
+Zusätzlich wird über das Setzen des entsprechenden Häkchens entschieden, ob die Panelüberschrift in fettem (bzw. "bold") Font angezeigt wird.
+Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert werden. 
+
 ### Styling der allgemeinen Widgets
 
 **Einstellung**
 
-![image](https://github.com/user-attachments/assets/1995b811-b576-48df-b243-2de4fb8932d5)
+![image](https://github.com/user-attachments/assets/0e7e97e6-90e6-47e0-9397-8d01bb4a5bbb)
 
 **Anzeige**
 
@@ -234,6 +239,9 @@ Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„
 13. Primäre Hintergrundfarben
 14. Rahmenfarben
 15. Widget Border Size, Widget Border Radius, Widget Headline Fontsize, Widget Subheadline Fontsize
+
+Zusätzlich wird über das Setzen des entsprechenden Häkchens entschieden, ob die Widgetüberschrift in fettem (bzw. "bold") Font angezeigt wird.
+Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert werden.
 
 ### Styling der allgemeinen Komponenten
 
@@ -247,33 +255,35 @@ Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„
 |---------------------|-----------------|
 | Subkomponente                 | Styling                  |
 | Text                          | ![image](https://github.com/user-attachments/assets/be47f6c6-6703-4a8a-84f3-c50344fdcf87) |
-| Text mit Icon                 | ![image](https://github.com/user-attachments/assets/592d48e9-7ba0-44e4-ad21-0d6187a3f06f) |
+| Text mit Icon                 | ![image](https://github.com/user-attachments/assets/731f76d6-9062-4d1d-9f2a-98d4ac5fbbab) |
 | Komponente: Diagramme         |                          |
 | Subkomponente                 | Styling                  |
-| 180°- Chart                   | ![image](https://github.com/user-attachments/assets/fae36859-a6bc-4d3f-aef3-453042085c61) |
-| 360°- Chart                   | ![image](https://github.com/user-attachments/assets/6444f4fd-036e-4cff-8e31-6dde8c8dc283) |
-| Stageable - Chart                   | ![image](https://github.com/user-attachments/assets/e4cf7fc8-d82c-4db8-ad35-003bd850e6f7) |
-| Linien - Chart                   | ![image](https://github.com/user-attachments/assets/f2b1f9e8-d744-4395-bd17-cc8782285ca8) |
-| Balken - Chart                   | ![image](https://github.com/user-attachments/assets/b913aaac-16e9-43af-92ae-3b23a9e0994b) |
-| Pie - Chart                   | ![image](https://github.com/user-attachments/assets/459c8359-2a25-473c-ad71-15e66f49534f) |
-| Measurement                   | ![image](https://github.com/user-attachments/assets/eee7fcaf-65b9-4123-a9ab-be4add8b6b24) |
+| 180°- Chart                   | ![image](https://github.com/user-attachments/assets/bcc08c32-2ab2-4205-b6bd-19195261c1b2) |
+| 360°- Chart                   | ![image](https://github.com/user-attachments/assets/da3b6a27-a207-4b6b-bbf4-35342dc7d76d) |
+| Stageable - Chart                   | ![image](https://github.com/user-attachments/assets/b0d7489a-b5be-4dfe-a332-d3c2be142351) |
+| Linien - Chart                   | ![image](https://github.com/user-attachments/assets/317a483f-cee1-4ac6-9d9a-19f7556ebaf8) |
+| Balken - Chart                   | ![image](https://github.com/user-attachments/assets/ff957486-57ac-4b9a-81f5-2dd14388384c) |
+| Pie - Chart                   | ![image](https://github.com/user-attachments/assets/cdda35b3-a6a8-4053-af7e-87f1bc9cb292) |
+| Measurement                   | ![image](https://github.com/user-attachments/assets/b3086838-fdaf-4c31-ae5b-3eb130ff52af) |
 | Komponente: Slider     |                          |
 | Subkomponente                 | Styling                  |
-| Farbiger Slider                   | ![image](https://github.com/user-attachments/assets/26d1fce0-0ccd-4856-a27e-ae77c1bd08fd) |
+| Farbiger Slider                   | ![image](https://github.com/user-attachments/assets/c44cca09-4454-41c8-808c-cd217166b8f1) |
+| Slider Übersicht                  | ![image](https://github.com/user-attachments/assets/4519bca0-d999-46b9-b9e4-6ca3e725a913) |
 | Komponente: Wetterwarnungen     |                          |
 | Subkomponente                 | Styling                  |
-| Wetterwarnungen                   | ![image](https://github.com/user-attachments/assets/c8c94b30-8f66-4bda-b07e-e3e42093a0cb) |
+| Wetterwarnungen                   | ![image](https://github.com/user-attachments/assets/8e978759-5c42-44a9-af4b-6dc60087573e) |
 | Komponente: Wert     |                          |
 | Subkomponente                 | Styling                  |
-| Wert                   | ![image](https://github.com/user-attachments/assets/c8c94b30-8f66-4bda-b07e-e3e42093a0cb) |
+| Wert                   | ![image](https://github.com/user-attachments/assets/be983c16-3939-4717-ad32-56b9e8601fc6) |
 
-- Änderungen können in der Vorschau überprüft werden.
+- Änderungen können in der Vorschau überprüft werden. Weitere spezifische Individualisierungen sind in der dedizierten Widget-Erstellung möglich. 
+- Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert werden.
 
 ### Styling der allgemeinen Logos
 
 **Einstellung**
 
-![image](https://github.com/user-attachments/assets/a97686bb-d066-43bf-a706-09cfb502d024) 
+![image](https://github.com/user-attachments/assets/3dcd777e-b51c-4379-ac6f-c7555183e6dd)
 
 **Anzeige**
 
@@ -288,7 +298,7 @@ Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„
 
 ### Styling der allgemeinen Schriftarten
 
-![image](https://github.com/user-attachments/assets/b3cb29ef-9f01-4fef-a20a-1088f408f273)
+![image](https://github.com/user-attachments/assets/793cc8cc-7729-4ebe-84dc-5174aa3c9553)
 
 - Im Menü in der Management View auf **„Farbgestaltung“** klicken.
 - Den Tab **„Schriftarten“** auswählen.
