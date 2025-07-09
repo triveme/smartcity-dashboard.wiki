@@ -315,19 +315,20 @@ Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert w
 
 - Im Menü auf **„Widgets“** klicken.
 
-![image](https://github.com/user-attachments/assets/f2642e03-5fda-4298-868d-4b3da817b574)
+![image](https://github.com/user-attachments/assets/d5aa00a4-9a30-41d0-92ad-d7312b0db557)
 
 - Oben rechts **„Neu erstellen“** wählen und Widget konfigurieren:
 
-![image](https://github.com/user-attachments/assets/13e64e80-9645-4a35-91c5-50148da98551)
+![image](https://github.com/user-attachments/assets/bea771b2-d3e5-4196-b655-b344125e0f79)
+
+Der Widget Wizard besteht aus drei Bereichen: 1. **„Allgemeine Informationen“**,  2. **„Tab Konfiguration“**,  3. **„Query Konfiguration“**
 
 #### **Allgemeine Informationen** ausfüllen
 
-![image](https://github.com/user-attachments/assets/aaa20a00-0bdb-4d74-bb30-d8f681ebf1cf)
+![image](https://github.com/user-attachments/assets/b3585936-195c-40da-8e60-1a38c3b2add1)
 
 - Name des Widgets
-- Individualisierung der Schriftfarbe mit HEX- und RGB-Werten
-- Möglichkeit, den Widgetnamen anzeigen oder nicht Anzeigen über das Setzen des entsprechenden Hakens
+- Möglichkeit, den Widgetnamen anzuzeigen oder nicht anzuzeigen über das Setzen des entsprechenden Hakens
 - Möglichkeit, Beschreibungen einzufügen: Nicht sichtbar im erstellten Dashboard. Sie ist lediglich relevant für Kommentare und Beschreibungen des Erstellers in der Verwaltungsansicht im Widget Wizzard
 - Name für die Subheadline
 - Größeneinstellung der Widgetkachel
