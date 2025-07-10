@@ -334,8 +334,10 @@ Der Widget Wizard besteht aus drei Bereichen: 1. **„Allgemeine Informationen�
 - Größeneinstellung der Widgetkachel
   * Höhe: Beliebig einstellbar, ausgenommen für Diagrammkomponenten. Diese haben einen Mindestwert von 400
   * Breite: Mögliche Breiten sind 1/3, 1/2 , 2/3, 3/3
-- Sichtbarkeit (rollenbasiert) und Größe (Höhe/Breite)
-- Möglichkeit des Setzens von Icons
+- Rollenbasierte Sichtbarkeit (Lese-Rechte, Schreibe-Rechte) durch das Setzen des entsprechenden Häkchens aktivieren.
+- Möglichkeit des Setzens von Icons über das Dropdown-Menü
+- Möglichkeit, das Teilen von Widgets zuzulassen, durch das Setzen des entsprechenden Häkchens.
+- Möglichkeit, den Datenexport zuzulassen, durch das Setzen des entsprechenden Häkchens. 
 
 ### Konfiguration von Komponenten
 #### **Tab Konfiguration** ausfüllen
