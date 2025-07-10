@@ -152,7 +152,7 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 ## Einstellungen von Informationen, Impressum und Datenschutzerklärung
 ![image](https://github.com/user-attachments/assets/35d2e384-1f89-47af-ac0f-63b3ac7dbca6)
 
-- Im Menü oder in der Management View auf **„Allgemein“** klicken.
+- Im Menü auf **„Allgemein“** klicken.
 - URL für Informationen, Impressum und Datenschutzerklärung hinterlegen und speichern.
 - Es kann die Funktionalität **„Farbschema-Wechsel erlauben“** über das Kästchen aktiviert werden.
 - Im Header gibt es einen Info-button, der für übergeordnete Informationen genutzt werden kann. In dem Freitextfeld kann dieses eingetragen und formatiert werden. Wenn dieser befüllt wird und der Button im Header geklickt wird, erscheint eine Informationskachel, die diese Informationen enthält.
@@ -171,7 +171,7 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 
 ![image](https://github.com/user-attachments/assets/2b24fcf6-31db-4108-8ab0-a1eae5d3ddb3)
 
-- Im Menü in der Management View auf **„Farbgestaltung“** klicken.
+- Im Menü auf **„Farbgestaltung“** klicken.
 - Den ersten Tab **„Layout“** anklicken.
 - Anpassbare Bereiche:
 1. Header
@@ -195,7 +195,7 @@ Alle Bereiche werden entsprechend des vorliegenden CI- bzw. Styleguide mit **„
 
 ![image](https://github.com/user-attachments/assets/16cdd2a4-e46f-459b-af91-40997562ee0c)
 
-- Im Menü in der Management View auf **„Farbgestaltung“** klicken.
+- Im Menü auf **„Farbgestaltung“** klicken.
 - Den Tab **„Dashboard“** auswählen.
 - Anpassbare Bereiche:
 8. Primäre und sekundäre Hintergrundfarben
@@ -213,7 +213,7 @@ Zusätzlich ist der **„Dashboard Informationstext“** in Schriftgröße und S
 
 ![image](https://github.com/user-attachments/assets/b00f7e0b-46da-4822-b6dc-38ebfaa2efcb)
 
-- Im Menü in der Management View auf **„Farbgestaltung“** klicken.
+- Im Menü auf **„Farbgestaltung“** klicken.
 - Den Tab **„Panel“** auswählen.
 - Anpassbare Bereiche:
 10. Primäre Hintergrundfarben
@@ -233,7 +233,7 @@ Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert w
 
 ![image](https://github.com/user-attachments/assets/8e7f5420-5381-48e1-9c5c-b1a79ed8350b)
 
-- Im Menü in der Management View auf **„Farbgestaltung“** klicken.
+- Im Menü auf **„Farbgestaltung“** klicken.
 - Den Tab **„Widget“** auswählen.
 - Anpassbare Bereiche:
 13. Primäre Hintergrundfarben
@@ -247,7 +247,7 @@ Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert w
 
 ![image](https://github.com/user-attachments/assets/277dc9e2-12d1-44bf-957f-f5b26c1f2d92)
 
-- Im Menü in der Management View auf **„Farbgestaltung“** klicken.
+- Im Menü auf **„Farbgestaltung“** klicken.
 - Den Tab **"Component"** oder **„Komponente“** auswählen.
 - Komponenten wie Diagramme, Slider und Karten können individuell angepasst werden.
 
@@ -289,7 +289,7 @@ Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert w
 
 ![image](https://github.com/user-attachments/assets/ebf3c994-67ca-4f0f-a5ab-fc016b861f87)
 
-- Im Menü in der Management View auf **„Farbgestaltung“** klicken.
+- Im Menü auf **„Farbgestaltung“** klicken.
 - Den Tab **„Logo“** auswählen.
 - Es gibt die Möglichkeit ein Header Logo und/oder ein Menü bzw. Sidebar-Logo anzuzeigen. 
 - Anpassbare Bereiche:
@@ -300,7 +300,7 @@ Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert w
 
 ![image](https://github.com/user-attachments/assets/793cc8cc-7729-4ebe-84dc-5174aa3c9553)
 
-- Im Menü in der Management View auf **„Farbgestaltung“** klicken.
+- Im Menü auf **„Farbgestaltung“** klicken.
 - Den Tab **„Schriftarten“** auswählen.
 - Anpassbare Bereiche:
   - Schriftfamilien, verfügbar ist: Helvetica, Arial, Verdana, Tahoma, Grill Sans, Times New Roman, Georgia, Palatino, Courier, Lucida, Monaco
@@ -633,7 +633,7 @@ Bei der Query Konfiguration wird ein „Sensor“ oder sonstige Datenquellen üb
 ### Erstellen von Dashboardseiten
 ![image](https://github.com/user-attachments/assets/8d9e86ac-2793-4634-8da2-eab6eccf5ae6)
 
-- Im Menü in der Management View auf **„Dashboardseiten“** klicken.
+- Im Menü auf **„Dashboardseiten“** klicken.
 - Oben rechts auf **„Neu erstellen“** klicken.
 ![image](https://github.com/user-attachments/assets/e73367d9-e98a-450f-ac88-a3d2a3f3f5d0)
 
@@ -675,7 +675,7 @@ In das erstellte Panel können über „+Widget hinzufügen“ ein bereits erste
 ### Zusammenführen von Dashboardseiten in einem Menü
 ![image](https://github.com/user-attachments/assets/4ff1bc90-6276-48a4-ad20-f9b5003cf811)
 
-- Im Menü in der Management View auf **„Menü“** klicken.
+- Im Menü auf **„Menü“** klicken.
 - Menüelemente können verschoben (Pfeilsymbol) oder gelöscht (Mülleimersymbol).
 
 ![image](https://github.com/user-attachments/assets/c23145bc-5d5a-44a1-b4c9-c2892e0fda66)
