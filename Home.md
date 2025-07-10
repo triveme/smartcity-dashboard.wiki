@@ -610,8 +610,18 @@ Bei der Query Konfiguration wird ein „Sensor“ oder sonstige Datenquellen üb
 •	E-Mailadresse hinterlegen
 •	Email Text erstellen
 
-### Kopieren von Widgets
-![image](https://github.com/user-attachments/assets/9552c3fc-9887-41f3-a365-f9a0aa5dda93)
+### Suchen von bestehenden Widgets
+![image](https://github.com/user-attachments/assets/fdf1a77d-558b-42ad-a635-1070df4bbf8d)
+
+- Über Namen Suchen: Es wird ein Wort eingegeben, das in dem Widget-Namen vorkommt. Die Liste aktualisiert sich mit allen Elementen, die dieses Wort im Namen beinhalten.
+
+![image](https://github.com/user-attachments/assets/c93ed96e-2734-43df-8559-7d5236d97626)
+![image](https://github.com/user-attachments/assets/9857053d-d620-4458-9592-9f769aad1935)
+
+- Über die Komponentenart suchen: in der nächsten Spalte kann über die Art der Komponente, wie "Diagramme" gefiltert werden. Die Liste aktualisiert sich mit allen Elementen, die diese Art der Komponente darstellen. Die Suche kann mit dem Typ der Komponente verfeinert werden, wie z.B. 180° Diagramm"
+
+### Kopieren von bestehenden Widgets
+![image](https://github.com/user-attachments/assets/50ff18d1-ecc0-4cea-88a9-c367779c029c)
 
 - In der Widgetliste kann für das gewünschte Widget ganz rechts das **"Copy-Symbol"** in Grün gedrückt werden. Dies erzeugt das gleiche Widget mit voreingestellten Konfigurationen für: 
   * Allgemeine Informationen 
@@ -621,13 +631,11 @@ Bei der Query Konfiguration wird ein „Sensor“ oder sonstige Datenquellen üb
 - Auf diese Weise muss lediglich die Query Konfiguration für eine neue Darstellung angepasst werden.
 
 ### Erstellen von Dashboardseiten
-![image](https://github.com/user-attachments/assets/42ab9df1-a67d-420e-9180-b6420f37ef22)
+![image](https://github.com/user-attachments/assets/8d9e86ac-2793-4634-8da2-eab6eccf5ae6)
 
 - Im Menü in der Management View auf **„Dashboardseiten“** klicken.
-![image](https://github.com/user-attachments/assets/1529a4df-8eb9-4f6e-9e5e-d59af9984077)
-
 - Oben rechts auf **„Neu erstellen“** klicken.
-![image](https://github.com/user-attachments/assets/1a60db03-6c18-4daf-91d2-315137e89c0e)
+![image](https://github.com/user-attachments/assets/e73367d9-e98a-450f-ac88-a3d2a3f3f5d0)
 
 - Folgende Angaben eintragen (rechte Seite): 
   * Name der Dashboardseite. Einmal gesetzt erscheint diese in der späteren Menüstruktur, Auf der Dashboardseite als Titel und im Header
@@ -636,17 +644,17 @@ Bei der Query Konfiguration wird ein „Sensor“ oder sonstige Datenquellen üb
   * Einstellen des Sichtbarkeit und Auswahl der entsprechenden, vordefinierten Rolle (Lese- und Schreibrechte), falls eine geschützte Ansicht gewählt wird. 
   * Auswahl des Types: Möglich sind Allgemein und Karte. Bei der Auswahl einer allgemeinen Seite werden die weiteren Schritte ausgeführt. Bei der Auswahl der Karte wird lediglich das bereits erstellt Kartenwidget ins Dropdownmenü gezogen.
   * Auswahl des Icons, der links neben dem Namen in der gleichen Farbe erscheint. 
-  * Möglichkeit einen Datenexportbutton zu aktivieren, über das Setzen des entsprechenden Hakens
+  * Möglichkeit das Teilen der Dashboard-Seite zuzulassen über das Setzen des entsprechenden Hakens
+  * Möglichkeit einen Datenexportbutton zu aktivieren über das Setzen des entsprechenden Hakens
   * Bei dem Typen „Karte“ nur noch auf Speichern drücken. 
 
 - Aufbau der Dashboardseite (linke Seite)
-![image](https://github.com/user-attachments/assets/e52809cf-ca9a-44c1-8b0c-200a2319a17e)
+![image](https://github.com/user-attachments/assets/54da9818-0ab6-4f73-a12c-858646803874)
 
   * Klicken auf **"Panel hinzufügen"**
-![image](https://github.com/user-attachments/assets/e2c595e9-0dc3-488e-98e3-090c36331753)
+![image](https://github.com/user-attachments/assets/25d0321b-241f-4fe2-ab4c-f4ce9d75da64)
 
-  * Panelnamen eintragen
-  * Farbe (HEX & RGB) des Panelnamens einstellen 
+  * Panelnamen eintragen 
   * Panelbreite einstellen. Möglich sind: 1/3, ½, 2/3, 3/3
   * Icon auswählen, dass neben dem Namen in der gleichen Farbe erscheint. 
   * Möglichkeit eine Infonachricht zu hinterlegen, die dauerhaft unten im Panel angezeigt wird
@@ -656,7 +664,9 @@ Bei der Query Konfiguration wird ein „Sensor“ oder sonstige Datenquellen üb
   * Über Pfeilsymbole können die Panele auf der Dashboardseite verschoben und angeordnet werden.
 
 - Füllen der Panele mit Widgets
-![image](https://github.com/user-attachments/assets/9c196e04-a891-4295-bbfb-be93338a5239)
+![image](https://github.com/user-attachments/assets/7d4f83c2-02f6-41a8-afe5-8d100b50c578)
+
+![image](https://github.com/user-attachments/assets/f006ffe4-4fa1-44ab-9051-f5d5d230d2b7)
 
 In das erstellte Panel können über „+Widget hinzufügen“ ein bereits erstelltes Widget in das Panel gesetzt werden. Die Größeneinstellung des Widgets erfolgte bereit bei dessen Erstellung. Über Pfeilsymbole können die Widgets im Panel verschoben und angeordnet werden. Im Anschluss speichern. 
 
