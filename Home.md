@@ -131,7 +131,7 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 ![image](https://github.com/user-attachments/assets/eaaf898e-fd40-4a27-bf33-b5741d5785a5)
 - Oben rechts auf **„Admin“** klicken, um zum Adminbereich weitergeleitet zu werden. 
 
-- Im Menü oder in der Management View **„Datenanbindung“** auswählen.
+- Im Menü **„Datenanbindung“** auswählen.
 ![image](https://github.com/user-attachments/assets/bbed158c-94ec-4cc5-8911-49a02bf173b8)
 
 - Optionen:
@@ -142,7 +142,7 @@ Die Backoffice-Suite für Smart City Services stellt eine zentrale Anlaufstelle 
 ![image](https://github.com/user-attachments/assets/eb38ef1b-f7df-43ab-9f14-cf5ba7d93c9f)
 
 - Folgende Informationen eingeben:
-  - Name, Type, Client ID, Client Secret, App User, App User Password, Auth URL, Live URL, Time Series URL, Collection/ Services
+  - Name, Type (NGSI-LD, NGSI-V2 und Orchideo), Client ID, Client Secret, App User, App User Password, Auth URL, Live URL, Time Series URL, Collection/ Services
   - d.	Collections / Services wird mit jeder neuen Datenservice des Plattformanbieter erweitert. Das bedeutet, dass gegebenenfalls erneut ein Service reinkopiert werden muss. Diese Information stellt der Plattformanbieter bereit.
   - Wenn alle Daten eingetragen wurden, muss auf **„speichern“** geklickt werden. 
 
