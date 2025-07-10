@@ -397,46 +397,65 @@ In Bereich "Tab Konfiguration" den Komponententyp auswählen und konfigurieren
 - Typ **„Stageable Chart“** hinzufügen:
   - Minimalwert und Maximalwert festlegen.
   - Einheit eintragen
-  - Festlegung der „Number of Tiles“ bzw. Anzahl der Felder. Die Anzahl der Felder bestimmt die Stufenwerte, somit auch die Stufenwerte. Es ist zu empfehlen, dass der Anzahl der Felder ein Teiler des Min. & Max Intervalls ist. So werden Dezimalstellen vermieden. 
-  - Es können die Farben (HEX & RGB) der der Stufe und ihre Werte in den Statischen Werten hinterlegt werden.
-  - Den Zahlen und Farben können Interpretative Texte und Icons zugeordnet werden. Diese werden über „Markierungen statische Werte“ definiert. Hier können auch die Farben (HEX & RGB) der Texte und Icons sind individualisierbar. 
+  - Festlegung der „Number of Tiles“ bzw. Anzahl der Felder. Die Anzahl der Felder bestimmt die Stufenwerte, somit auch die Stufenwerte. 
+Hinweis: Es ist zu empfehlen, dass der Anzahl der Felder ein Teiler des Min. & Max Intervalls ist. So werden Dezimalstellen vermieden. 
+  - Es können die Farben (HEX & RGB) der Skale und ihre Grenzwerte in den **„Statischen Werten“** hinterlegt werden.
+  - Den Zahlen und Farben können Interpretative Texte und Icons zugeordnet werden. Diese werden über „Markierungen statische Werte“ definiert. Hier sind die Farben (HEX & RGB) der Texte und Icons sind individualisierbar. 
   - Über das „Plus“ werden Werte (statisch oder Markierungen) erweitert und über das „Minus“ wieder entfernt. 
   - Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
-- Der Stageable Chart benötigt eine Query Konfiguration
+- Das Stageable Chart benötigt eine Query Konfiguration (wird im kommenden Teil "Query Konfiguration" erklärt)
 - Im Anschluss speichern
 
 #### Diagrammkomponente III konfigurieren
-![image](https://github.com/user-attachments/assets/4696f32f-ec59-46e6-a613-c68cfc67c0a0)
+![image](https://github.com/user-attachments/assets/4a3cce1d-1b23-4da6-ad83-64ef3cb3f86f)
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„Kuchendiagramm“** oder **"Pie Chart"** hinzufügen:
+  - Möglichkeit, ob ein Bilddownload zugelassen wird über das Setzen des entsprechenden Häkchens.
   - Alle Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
   - Der Stageable Chart benötigt eine Query Konfiguration
 - Im Anschluss speichern
 
 #### Diagrammkomponente IV konfigurieren
-![image](https://github.com/user-attachments/assets/7dc2d52b-a118-4c04-8ea7-419fe95cbea7)
+![image](https://github.com/user-attachments/assets/63fa4092-f029-46bf-a01e-5b82dc8c3bb0)
 
 oder
 
-![image](https://github.com/user-attachments/assets/8c884b88-0585-45ab-aaa6-edd63486be25)
+![image](https://github.com/user-attachments/assets/20df4a42-8a4e-447c-bdf6-27e1b1622dd1)
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„Liniendiagramm und Balkendiagramm“** oder **"Line Chart und Bar Chart"** hinzufügen:
   * Festlegung der X-Achsenbeschriftung
   * Festlegung der Y-Achsenbeschriftung
-  * Möglichkeit der Aktivierung einer Legende über das Setzen des entsprechenden Hakens. Die Position kann „Top“ oder „Left“ ausgewählt werden
-  * Möglichkeit der Aktivierung eines Filters über das Setzen des entsprechenden Hakens. Der Filter zieht sich seine Elemente aus den Sensorattributen. Diese werden in der Query Konfiguration ausgewählt.
+  * Möglichkeit die Datumsanzeige der X-Achse einzustellen (Standard, nur Jahr, nur Monat (Jahr bei Jahreswechsel))
+  * Möglichkeit der Aktivierung einer Legende über das Setzen des entsprechenden Hakens. Die Legende erscheint oberhalb des Diagramms. Elemente der Legende können durch klicken aktiviert und deaktiviert werden, so dass ein gezielter Vergleich einzelner Wertereihen möglich ist.
+  * Möglichkeit der Aktivierung eines Filters über das Setzen des entsprechenden Hakens. Der Filter zieht sich seine Elemente aus den Sensorattributen. So könne verschieden Attribute eines Sensors über mehrere Standorte verglichen werden. Diese werden in der Query Konfiguration ausgewählt.
+  * Möglichkeit, ob ein Bilddownload zugelassen wird über das Setzen des entsprechenden Häkchens. 
   * Möglichkeit der Aktivierung eines Zooms über das Setzen des entsprechenden Hakens.
-  * LINIENDIAGRAMM: Möglichkeit der Umstellung der Linien zu einem Stufengraphen durch das Setzen des entsprechenden Hakens. 
-  * BALKENDIAGRAMM: Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens. 
+
+  * Möglichkeit der Skalierung der Y-Achse über das Setzen des entsprechenden Hakens. So kann ein Minimalwert und ein Maximalwert eingetragen werden.
+    ![image](https://github.com/user-attachments/assets/f7d591dc-0141-4840-9c43-b97e6a2025fa)
+
+  * BESONDERHEITEN LINIENDIAGRAMM: 
+    * Möglichkeit der Umstellung der Linien zu einem Stufengraphen durch das Setzen des entsprechenden Hakens. 
+      ![image](https://github.com/user-attachments/assets/7e0d0463-1c62-40bc-9a3b-2a658ae0d19f)
+
+    * Möglichkeit der Aktivierung eines Zooms für die Y-Achse über das Setzen des entsprechenden Hakens.
+      ![image](https://github.com/user-attachments/assets/d6fb9ca3-52df-408c-8dd9-2c786645070e)
+
+    * Möglichkeit der Aktivierung einer gestapelten Farbgebung zwischen Linien über das Setzen des entsprechenden Hakens.
+      ![image](https://github.com/user-attachments/assets/b31bf388-5638-4407-9ebb-84dab781331d)
+
+  * BESONDERHEITEN BALKENDIAGRAMM: 
+    * Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens. 
+
   * Es können Grenzwertlinien als statische Werte hinzugefügt werden. Deren Farben (HEX & RGB) sind individualisierbar.
   * Über das „Plus“ werden statische Werte erweitert und über das „Minus“ wieder entfernt. 
   * Das Linien- und Balkendiagramm benötigen eine Query Konfiguration
   * Im Anschluss speichern
 
 #### Diagrammkomponente V konfigurieren
-![image](https://github.com/user-attachments/assets/993d46f7-6f26-4496-a0fc-189bda0afb62)
+![image](https://github.com/user-attachments/assets/60968187-8646-44e3-a013-c956e85a1316)
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„Messungen“** hinzufügen:
@@ -449,7 +468,7 @@ oder
 - Im Anschluss speichern
 
 #### Sliderkomponente I konfigurieren
-![image](https://github.com/user-attachments/assets/a4c81c48-bd2b-4193-b04b-113f50680663)
+![image](https://github.com/user-attachments/assets/6c37ca3a-fa58-44a8-8ada-b3986e06b1fc)
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„farbiger Slider“** hinzufügen:
@@ -464,7 +483,7 @@ oder
 - Im Anschluss speichern
 
 #### Sliderkomponente II konfigurieren
-![image](https://github.com/user-attachments/assets/b7699860-7214-4d08-a5bf-9cf0035d9b98)
+![image](https://github.com/user-attachments/assets/257491af-5847-4b28-80c8-ef34ee37b870)
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„Slider Übersicht“** hinzufügen:
@@ -487,8 +506,14 @@ oder
   * Setzen des dynamisch einfahrenden Seitenbanners
     * Für diese Teilkonfiguration muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die richtigen dynamischen Attribute 
     * für die Komponenten auf dem Seitenbanner gesetzt werden. 
-    * Auswahl der Komponente, die auf dem Seitenbanner angezeigt wird. Jede Komponente wird in reduzierter Form angelegt. Es gibt eine reduzierte Auswahl an Komponenten. 
+    * Auswahl der Komponente, die auf dem Seitenbanner angezeigt wird. Jede Komponente wird in reduzierter Form angelegt. Es gibt eine reduzierte Auswahl an Komponenten. In Version 1.0.4: 
+      * Informationen (Text und Text mit Icon)
+      * Diagramm (180°-Chart, Stageable Chart, reduziertes Liniendiagramm und reduziertes Balkendiagramm)
+      * Wert mit dynamischen Interpretationselementen
+      * Bild (als Sensorattribut und URL)
+      * Buttons (Jumpoff URL und Jumpoff Sensor Attribute)
     * Über das „Plus“ werden Komponenten erweitert und über das „Minus“ wieder entfernt. 
+    * Über das „Pfeil“ kann die Reihenfolge der Komponenten innerhalb des Seitenbanners verschoben werden.
   * Setzen eines Filters
     * Für diese Teilkonfiguration muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die richtigen dynamischen Attribute für den Filter gesetzt werden. 
   * Setzen einer Legende
@@ -501,7 +526,7 @@ Es ist möglich auszuwählen „Nur Pin“, „Nur geometrische Form“, „Komb
   * Der Pin gibt die Position klar wieder und die geometrische Form erzeugt die schwellenwertabhängig eingefärbten Raster der Heat Map.
   * Als geometrische Form können ausgewählt werden: Quadrat, Rechteck, Kreis, Hexagon
   * Die Größe der geometrischen Form wird über „Formgröße“ eingestellt
-  * Die Formfarbe kann auf einen Farbton eingefärbt werden, um Bereich zu markieren. Mit dem Setzen des entsprechenden Hakens kann die Form eine sensorwertabhängige Farbe erhalten. Hierfür wird bei der Einstellung erst das Attribut ausgewählt und die statischen Werte, wie bereits beschreiben, gesetzt. 
+  * Die Formfarbe kann auf einen Farbton eingefärbt werden, um Bereich zu markieren.  
   * Für die Pins werden unter „Marker Optionen“ die Grundfarbe und die aktive Farbe ausgewählt. Anschließend wird ein Icon ausgewählt und mit einer Farbe (HEX & RGB) versehen. 
 - Kartenstyles
   * Standardmäßig wird die Leaflet Ansicht von Open Street Map eingesetzt
@@ -524,15 +549,17 @@ Für die Kartenansicht definiert werden
 - Im Anschluss speichern
 
 #### Kombinierte Komponenten konfigurieren
-![image](https://github.com/user-attachments/assets/e1f37cb0-44e6-4dd3-b89f-d210e132a3d7)
+![image](https://github.com/user-attachments/assets/43b0a060-8059-484b-a1cc-158202e1c7b4)
 
 - Komponente **Kombinierte Komponente** auswählen.
-- Dieser Komponententyp soll zwei bereits bestehende/erstellte Widgets übereinander anordnen
+- Dieser Komponententyp soll bereits bestehende/erstellte Widgets übereinander anordnen
 - Diese können bei „Widget für obere Position“ und „Widget für untere Position“ ausgewählt werden
+- Zusätzliche Widgets können über den Button "Widget hinzufügen" implementiert werden. Über das "minus" Symbol werden Widgets wieder entfernt.
+- Es wird über das Dropdown Menü unter "Layout" ausgewählt, ob die Widgets Nebeneinander oder Untereinander angeordnet werden. 
 - Im Anschluss speichern
 
 #### Wertkomponente konfigurieren
-![image](https://github.com/user-attachments/assets/b23bb55e-57dc-4729-bf5a-742363b25ec9)
+![image](https://github.com/user-attachments/assets/dfed0dbd-a9b0-4459-a89e-d5f999c86856)
 
 - Komponente **Wert** auswählen.
 - Festlegung der Einheit
@@ -545,15 +572,15 @@ Für die Kartenansicht definiert werden
 - Im Anschluss speichern
 
 #### iFrame - Komponente konfigurieren
-![image](https://github.com/user-attachments/assets/6bea02c5-2579-49c9-b3bf-d13797d4a0c2)
+![image](https://github.com/user-attachments/assets/1feb8033-cc2f-4e98-9789-b77d0962dd49)
 
 - Komponente **iFrame** auswählen.
-- Dieser Komponententyp soll eine andere Webseite in das Widget einbetten, welches innerhalb des Widgets bedient werden kann 
+- Dieser Komponententyp soll eine andere Webseite oder ein anderes Drittsystem (wie "Starkregensimulationskarten") in das Widget einbetten, welches innerhalb des Widgets bedient werden kann 
 - Diese kann über ihr URL eingetragen werden
 - Im Anschluss speichern
 
 #### Bildkomponente konfigurieren
-![image](https://github.com/user-attachments/assets/7305a475-839c-4bd7-ae7e-90e5f42de553)
+![image](https://github.com/user-attachments/assets/c9cbbde0-8f40-494e-a4d3-38c690b7fc55)
 
 - Komponente **Bild** auswählen.
 - Bilder können über ihre URL oder das Hochladen einer Datei hinterlegt werden
@@ -564,9 +591,9 @@ Für die Kartenansicht definiert werden
 ### Query Konfiguration
 Bei der Query Konfiguration wird ein „Sensor“ oder sonstige Datenquellen über die Plattform einem Widget zugeordnet. Somit werden die oben beschriebenen Komponenten mit Daten gefüllt und können in der eingestellten Konfiguration die Daten visualisieren. Die Datenplattform wurde bereit in Kapitel XX angebunden. 
 
-![image](https://github.com/user-attachments/assets/5f87aea8-72c5-4023-b70c-96eaf6c80fd4)
+![image](https://github.com/user-attachments/assets/fff4b250-1682-4ec7-973a-e8653836ad5f)
 
-![image](https://github.com/user-attachments/assets/48c14595-40d3-474b-92d4-188fad52bc9a)
+![image](https://github.com/user-attachments/assets/897a3650-a7a0-4901-a839-5bbc4dd04d9b)
 
 - Auswahl der Datenquelle über ein Dropdown Menü. Mögliche Datenquellen wurden bereits in Kapitel XX angebunden und füllen das Dropdown. 
 - Einstellen des Aktualisierungsintervalls
