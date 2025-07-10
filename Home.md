@@ -325,7 +325,7 @@ Der Widget Wizard besteht aus drei Bereichen: 1. **„Allgemeine Informationen�
 
 ---
 
-#### **Allgemeine Informationen** ausfüllen
+#### **1. Allgemeine Informationen** ausfüllen
 
 ![image](https://github.com/user-attachments/assets/b3585936-195c-40da-8e60-1a38c3b2add1)
 
@@ -342,29 +342,34 @@ Der Widget Wizard besteht aus drei Bereichen: 1. **„Allgemeine Informationen�
 - Möglichkeit, den Datenexport zuzulassen, durch das Setzen des entsprechenden Häkchens. 
 
 ### Konfiguration von Komponenten
-#### **Tab Konfiguration** ausfüllen
+#### **2. Tab Konfiguration** ausfüllen
 In Bereich "Tab Konfiguration" den Komponententyp auswählen und konfigurieren
 - Es wird die gewünschte Komponente über das Dropdown Menü ausgewählt
 - Bei Komponenten mit unterschiedlichen Typen (vorher Subkomponente) wird der Typ ebenfalls über ein weiteres Dropdown Menü ausgewählt
 - Die erstellte Konfiguration kann in der Vorschau rechts in der Kachel geprüft werden
 
 #### Informationskomponente I konfigurieren
-![image](https://github.com/user-attachments/assets/31ac382a-0962-4036-a3c9-d5002c1c8b1b)
+![image](https://github.com/user-attachments/assets/62de3404-11bb-4437-9855-baf65e594ec4)
 
 - Komponente **„Informationen“** auswählen.
 - Typ **„Text“** hinzufügen:
   Es sind die Grundlegenden Textbearbeitungsfunktionalitäten verfügbar
-  * Dick - Bold, Kursiv - Italic und Unterstrichen - underlined
+  * Dick - Bold, Kursiv - Italic, Unterstrichen - Underlined, Monospace, Exponenten, Indexzahlen
   * Aufzählungen als Zahl und Punkt
   * Größenformate
+  * Textversatz
+  * Textpositionen (linksbündig, zentriert, rechtsbündig, block)
   * Hinterlegen von Hyperlinks
   * Schriftfarbe
   * Farbe Schriftmarker
-  * Zentrierung
+  * Embedded Links
+  * Icons
+  * Bilder Einfügen (Hinweis: Eingefügten Bildern können Links zugewiesen werden, sodass diese als Schaltflächen bzw. Buttons innerhalb von Panelen einsetzbar sind)
+
 - Im Anschluss speichern
 
 #### Informationskomponente II konfigurieren
-![image](https://github.com/user-attachments/assets/2aa3e575-04e6-4631-a688-b0586ed6f2ba)
+![image](https://github.com/user-attachments/assets/1d9c24e3-6658-44ea-8daf-8d08a85e5e8a)
 
 - Komponente **„Informationen“** auswählen.
 - Typ **„Icon mit Link“** hinzufügen:
