@@ -323,6 +323,8 @@ Die Einstellungen müssen final mit dem Button **„Speichern“** gespeichert w
 
 Der Widget Wizard besteht aus drei Bereichen: 1. **„Allgemeine Informationen“**,  2. **„Tab Konfiguration“**,  3. **„Query Konfiguration“**
 
+---
+
 #### **Allgemeine Informationen** ausfüllen
 
 ![image](https://github.com/user-attachments/assets/b3585936-195c-40da-8e60-1a38c3b2add1)
