@@ -493,15 +493,15 @@ oder
 - Im Anschluss speichern
 
 #### Kartenkomponente konfigurieren
-![image](https://github.com/user-attachments/assets/7d864c00-7ff2-4e25-bcfd-c15ff19a6fe0)
+![image](https://github.com/user-attachments/assets/ad3ff4cc-222d-4a39-9425-558231bdaa46)
 
-![image](https://github.com/user-attachments/assets/82e7d7d9-073c-4578-8344-09ad63c11802)
+![image](https://github.com/user-attachments/assets/7681b50c-2d74-4aa6-9704-fb3b50181a23)
 
 - Komponente **„Karte"** auswählen.
-- Karten Typ: **"Kombinierte Karte": 
+- Karten Typ: **"Kombinierte Karte"**: 
   - Diese Komponente fügt zwei Karten (Sensorgruppen) in einer Karte zusammen. Die erstellten Seitenbannereinstellungen der Ursprungskarte werden übernommen. Die kominierte Karte filtert nach den Ursprungskarten, somit Sensorgruppen. 
 - Karten Typ **„Pin“** hinzufügen:
-  -Der Karte benötigt in jedem Konfigurationsgrad eine Query Konfiguration.
+  Die Karte benötigt in jedem Konfigurationsgrad eine Query Konfiguration.
 - Mit dem Setzen des entsprechenden Hakens können Popups (Seitenbanner), Scrollfunktionen, Zoomfunktionen, Filter und Legende auf der Karte aktiviert werden.
   * Setzen des dynamisch einfahrenden Seitenbanners
     * Für diese Teilkonfiguration muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die richtigen dynamischen Attribute 
@@ -541,7 +541,7 @@ Für die Kartenansicht definiert werden
 - Im Anschluss speichern
 
 #### Wetterwarnungen konfigurieren
-![image](https://github.com/user-attachments/assets/4e82be76-149e-4687-b0ed-98a3efa75a81)
+![image](https://github.com/user-attachments/assets/0bd77225-7b4a-4db3-910d-ecce0ced0d84)
 
 - Komponente **Wetterwarnungen** auswählen.
 - Für diesen Komponententypen muss eine Query Konfiguration vorgeschaltet durchgeführt werden. Erst dann können die Warnungen und Hinweise über die Plattform geladen werden 
@@ -673,30 +673,24 @@ In das erstellte Panel können über „+Widget hinzufügen“ ein bereits erste
 - Unerwünschte Dashboadseiten werden über das **„Mülleimer-Symbol“** gelöscht. 
 
 ### Zusammenführen von Dashboardseiten in einem Menü
-![image](https://github.com/user-attachments/assets/4bcf7d49-e478-4bcf-83bf-e6d8c6c63c70)
+![image](https://github.com/user-attachments/assets/4ff1bc90-6276-48a4-ad20-f9b5003cf811)
 
 - Im Menü in der Management View auf **„Menü“** klicken.
-
-![image](https://github.com/user-attachments/assets/3bb01fae-8da7-4f74-b705-819af1e34b54)
-
 - Menüelemente können verschoben (Pfeilsymbol) oder gelöscht (Mülleimersymbol).
 
-![image](https://github.com/user-attachments/assets/0b7844cd-c755-452d-bbfd-b2276af3a2ad)
+![image](https://github.com/user-attachments/assets/c23145bc-5d5a-44a1-b4c9-c2892e0fda66)
 
-- Zunächst wird der „Elementtyp ausgewählt. Möglich sind „Dashboardseite“ und „Gruppe“
+- Zunächst wird der „Elementtyp“ ausgewählt. Möglich sind „Dashboardseite“ und „Gruppe“
 
 **Dashboardseite**
 - Es wird über das Dropdown die bereits erstellte Seite ausgewählt
-- Rechts haben wir die Möglichkeit die Seite direkt zu bearbeiten. 
-- Die Menüschriftfarbe (HEX & RGB) kann eingestellt werden
+- Über den Button **„Dashboard Bearbeiten“** rechts haben wir die Möglichkeit die Seite direkt zu bearbeiten. 
 
 **Gruppe**
 - Die Gruppe erhält einen Namen
-- Der Schriftfarbe (HEX & RGB) kann eingestellt werden. 
 - Der Gruppe wird eine URL zugeordnet
 - Möglichkeit ein Icon auszuwählen, das neben dem Gruppennamen erscheint.
-- Möglichkeit eine Hoverfarbe (HEX & RGB) zu setzen
-- Die Hoverfarbe kann im einen Farbverlauf umgewandelt werden, durch das setzen des entsprechenden Hakens 
+
 
 - Änderungen werden automatisch gespeichert
 
@@ -705,15 +699,17 @@ In das erstellte Panel können über „+Widget hinzufügen“ ein bereits erste
 
 
 ### Bearbeiten bestehender Elemente
-- Nach Aktivierung des **„Bearbeiten“-Modus** können Elemente direkt angepasst werden.
-- Änderungen werden automatisch gespeichert.
+![image](https://github.com/user-attachments/assets/3d56b4aa-6a41-4263-8b6b-debf8600d368)
+
+- Nach Aktivierung des **„Bearbeiten“-Modus** erscheinen Stiftsymbole an den Überschriften der Dashboardseiten, Panele und Widgets. 
+- Über die Stiftsymbole können Elemente direkt in der Admin View angepasst werden.
 
 ---
 
 ## Kopieren bestehender Dashboardseiten
-![image](https://github.com/user-attachments/assets/002bd5c3-ec02-4bf9-8c5d-6d76d7aef91f)
+![image](https://github.com/user-attachments/assets/4587cb60-3d63-4eff-9685-cda2db220175)
 
-In der Liste Dashboardseiten kann für die gewünschte Dashboardseite ganz rechts des Copy-Symbols in Grün gedrückt werden. 
+In der Liste Dashboardseiten kann für die gewünschte Dashboardseite ganz rechts das Copy-Symbols in Grün gedrückt werden. 
 Dies erzeugt die gleiche Dashboardseite mit den voreingestellten Konfigurationen für
 - Allgemeine Informationen
 - Layout: Panele, Widgets etc. 
@@ -733,7 +729,7 @@ Bestehende Elemente können direkt in der Dashboardansicht bearbeitet werden.
 - Als Admin Einloggen
 - Oben rechts den Slider „Bearbeiten“ Aktivieren. 
 
-![image](https://github.com/user-attachments/assets/48b8d316-54b9-4aa7-8828-f7a5991ff44e)
+![image](https://github.com/user-attachments/assets/5065d3dd-764b-4c8f-9c1e-d2da42fa3349)
 
 Es erscheinen Stiftbuttons zum Bearbeiten der einzelnen Elemente, neben den Titeln.
 
