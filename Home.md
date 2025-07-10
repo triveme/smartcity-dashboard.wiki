@@ -391,7 +391,7 @@ In Bereich "Tab Konfiguration" den Komponententyp auswählen und konfigurieren
 - Im Anschluss speichern
 
 #### Diagrammkomponente II konfigurieren
-<img width="1696" height="1010" alt="image" src="https://github.com/user-attachments/assets/28145ff2-2b23-4828-aa82-d481fea7476d" />
+![image](https://github.com/user-attachments/assets/28145ff2-2b23-4828-aa82-d481fea7476d)
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„Stageable Chart“** hinzufügen:
