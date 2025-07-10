@@ -380,7 +380,7 @@ In Bereich "Tab Konfiguration" den Komponententyp auswählen und konfigurieren
 - Im Anschluss speichern
 
 #### Diagrammkomponente I konfigurieren
-![image](https://github.com/user-attachments/assets/0d9bda1f-9e53-4886-8439-33c27ec057b8)
+<img width="1672" height="1014" alt="image" src="https://github.com/user-attachments/assets/43639af3-9154-4e9a-af02-86ad7957fe87" />
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„180° Diagramm oder 360° Diagramm“** hinzufügen:
@@ -391,7 +391,7 @@ In Bereich "Tab Konfiguration" den Komponententyp auswählen und konfigurieren
 - Im Anschluss speichern
 
 #### Diagrammkomponente II konfigurieren
-![image](https://github.com/user-attachments/assets/f33503a7-b95f-4d5d-a28e-db156a9cef77)
+<img width="1696" height="1010" alt="image" src="https://github.com/user-attachments/assets/28145ff2-2b23-4828-aa82-d481fea7476d" />
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„Stageable Chart“** hinzufügen:
