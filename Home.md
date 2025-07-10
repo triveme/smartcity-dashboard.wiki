@@ -380,7 +380,7 @@ In Bereich "Tab Konfiguration" den Komponententyp auswählen und konfigurieren
 - Im Anschluss speichern
 
 #### Diagrammkomponente I konfigurieren
-<img width="1672" height="1014" alt="image" src="https://github.com/user-attachments/assets/43639af3-9154-4e9a-af02-86ad7957fe87" />
+![image](https://github.com/user-attachments/assets/43639af3-9154-4e9a-af02-86ad7957fe87)
 
 - Komponente **„Diagramm** auswählen.
 - Typ **„180° Diagramm oder 360° Diagramm“** hinzufügen:
