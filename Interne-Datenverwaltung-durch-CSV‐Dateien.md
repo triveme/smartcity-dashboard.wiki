@@ -1,5 +1,104 @@
 Wenn keine Datenplattform zur Verfügung steht, ist es möglich eine interne Datenquelle anzulegen, welche durch CSV Dateien mit Daten versorgt werden kann.
 
+# Konzept
+Datenlieferant für das Smart-City-Dashboard ist eine urbane Datenplattform. Liegen die zu visualisierten Daten noch nicht in einer solchen Plattform vor und um trotzdem eine Visualisierung zu ermöglichen, wird das Smart-City-Dashboard um einen Importer für standardisierte CSV-Dateien erweitert. Diese Daten können dann als „lokale“ Datenplattform in den Dashboards genutzt werden.
+Im Folgenden wird die dafür nötige Struktur der CSV-Dateien im Detail beschrieben. 
+
+## Zielbild CSV-Datenimport
+
+Die hier definierte CSV-Struktur dient als standardisierte Import-Schnittstelle für tabellarische Daten in das Smart-City-Dashboard, ohne dass eine dedizierte Datenplattform erforderlich ist. Sie ermöglicht eine flexible, aber formalisierte Abbildung zeit- und regionsbezogener Daten mit zusätzlichen Klassifizierungen.
+
+## Datenmodell – Grundstruktur
+Die Daten sind zeitabhängig und bereichsbezogen aufgebaut (z. B. Städte, Gemeinden). Zusätzlich können innerhalb jeder Zeitperiode und Region Unterkategorien (z. B. „gesamt“, „männlich“, „weiblich“) existieren. Das Datenmodell ist somit dreidimensional:
+* Zeit
+* Raum (Region)
+* Kategorien / Untergruppen
+
+## Aufbau der CSV-Datei
+Die Datei ist modular aufgebaut und besteht aus mehreren logisch voneinander trennbaren Bereichen:
+
+### Kopfzeilen – Zeit & Kategorien
+
+<img width="756" height="326" alt="Bild28" src="https://github.com/user-attachments/assets/4f2ceff3-e736-4eef-a53f-fcc804bcfab5" />
+
+Die obersten Zeilen der CSV definieren die zeitlichen Dimensionen und weitere hierarchische Spaltenüberschriften (z. B. Geschlecht).
+
+<img width="756" height="323" alt="Bild29" src="https://github.com/user-attachments/assets/297f22e2-ac58-44f5-aa1a-6af2cba877f3" />
+
+* Die Überschriften für die Zeitperioden können sich über **mehrere Zeilen** erstrecken.
+* Die **Anzahl dieser Zeit-Kopfzeilen** wird **manuell konfiguriert**
+* Wenn in der ersten Zelle Jahr oder Schuljahr angegeben wird, können folgende Werte verarbeitet werden:
+    * festes Jahr:
+        * 2015 => 2015-01-01T11:00:00.000Z
+    * Jahreszeitraum:
+        * 2015-2024 = 2015-01-01T11:00:00.000Z
+
+Wenn in der ersten Zelle **Zeit*** angegeben wird, können folgende Werte verarbeitet werden:
+
+* 13.02.2025 => 2025-02-13T11:00:00.000Z
+* 13/02/2025 => 2025-02-13T11:00:00.000Z
+* 13-02-2025 => 2025-02-13T11:00:00.000Z
+* 2025.02.13 => 2025-02-13T11:00:00.000Z
+* 2025-02-13 => 2025-02-13T11:00:00.000Z
+* 2025/02/13 => 2025-02-13T11:00:00.000Z
+* 2025-02-13 => 2025-02-13T11:00:00.000Z
+* 05.2025 => 2025-05-01T10:00:00.000Z
+* 05/2025 => 2025-05-01T10:00:00.000Z
+* 2025.05 => 2025-05-01T10:00:00.000Z
+* 2025/05 => 2025-05-01T10:00:00.000Z
+* 2025-05 => 2025-05-01T10:00:00.000Z
+* 13.01.2025 15:30 => 2025-01-13T14:30:00.000Z
+* 13-01-2025 15:30 => 2025-01-13T14:30:00.000Z
+* 13/01/2025 15:30 => 2025-01-13T14:30:00.000Z
+* 13.01.2025T15:30 => 2025-01-13T14:30:00.000Z
+* 13-01-2025T15:30 => 2025-01-13T14:30:00.000Z
+* 13/01/2025T15:30 => 2025-01-13T14:30:00.000Z
+* 2025.01.13 15:30 => 2025-01-13T14:30:00.000Z
+* 2025.01.13T15:30 => 2025-01-13T14:30:00.000Z
+* 2025-01-13 15:30 => 2025-01-13T14:30:00.000Z
+* 2025-01-13T15:30 => 2025-01-13T14:30:00.000Z
+* 2025/01/13 15:30 => 2025-01-13T14:30:00.000Z
+* 2025/01/13T15:30 => 2025-01-13T14:30:00.000Z
+
+Das System konvertiert die Werte in den angegeben Zeit- Stempel , behält aber auch die originalen Werte als Zeit-Labels in der Datenbank, welche dann im Diagramm angezeigt werden
+
+### Datenbeginn
+
+<img width="756" height="323" alt="Bild30" src="https://github.com/user-attachments/assets/c61f379f-103d-485e-9afe-b2e7fc39d91d" />
+
+Der **Beginn des eigentlichen Datenbereichs*** (erste Datenzelle) wird ebenfalls **konfigurierbar festgelegt**, im Beispiel ist das C5.
+
+Beim Hochladen der CSV (siehe Anwenderdokumentation) muss dies folgendermaßen angegeben werden "Index Daten-Spalte" = 2 und "Index Daten-Zeile" = 4. Also vereinfacht gesagt, vor dem Beginn der Daten gibt es 2 Spalten und 4 Zeilen.
+
+Alle Zeilen **zwischen den Kopfzeilen und den Datenzeilen** gelten als **Meta-Beschreibung** und werden jedem einzelnen Datenwert als Attribut mitgegeben. Diese können im Dashboard als **Filter- oder Gruppierungsoptionen** genutzt werden.
+
+### Datenzeilen
+
+<img width="756" height="322" alt="Bild31" src="https://github.com/user-attachments/assets/9e5bcb10-5a7d-4e10-a654-64b138581c68" />
+
+Die **erste Spalte jeder Datenzeile enthält die ID** der Dateneinheit (z. B. Gemeinde-ID, Sensor-ID).
+
+<img width="756" height="325" alt="Bild32" src="https://github.com/user-attachments/assets/27f14dd2-0d83-49bc-9dbe-4664e6a337d5" />
+ 
+Die Spalten **zwischen ID und dem Beginn der eigentlichen Zeitreihen-Daten** enthalten **Label-Informationen**, z. B. Name der Gemeinde, Regionstyp, Klassifikationen etc.
+Alle weiteren Spalten enthalten die **Werte**, entsprechend den Kopfzeilen-Kategorien.
+
+### Validierung und Vorverarbeitung
+
+Um konsistente und verarbeitbare Daten sicherzustellen, gelten folgende Regeln:
+
+**Zahlenformate:**
+* Zellen mit Nicht-Ziffern-Inhalten (z. B. <5) werden in numerische Werte transformiert (z. B. <5 → 5).
+* Nicht-numerische Inhalte (Text, Symbole) außerhalb dieses Musters gelten als fehlerhaft und werden als leere Zellen interpretiert
+ 
+**Leere Zellen:**
+* Leere Datenzellen innerhalb der Zeitreihen werden nicht importiert und gelten als fehlende Werte.
+* Leere Label-Zellen werden als null übernommen.
+
+**IDs** müssen eindeutig sein
+
+
+
 # Anwenderdokumentation
 ## Admin-Seite aufrufen
 Als Administrator anmelden (Menü oben rechts)
