@@ -1,8 +1,6 @@
-# Rollen und Rechte
-
 Das Nutzer- und Rollenmanagement sowie der Login des Smart City Dashboards erfolgen über **Keycloak**.
 
-## Adminbereich
+# Adminbereich
 
 Für den Adminbereich sind zwei Rollen definiert:
 
@@ -18,7 +16,7 @@ Für den Adminbereich sind zwei Rollen definiert:
 
 <img width="1112" alt="Admin-Rollen" src="https://github.com/user-attachments/assets/15645ef7-6880-4876-aede-7ab76ab148bc" />
 
-## Mandantenzuordnung
+# Mandantenzuordnung
 
 Da das Smart City Dashboard mandantenbasiert arbeitet, muss jedem Benutzer ein Mandant zugewiesen werden.  
 Die Zuordnung erfolgt über ein Benutzerattribut mit dem Namen **`mandator_code`**, in dem die **ID des Mandanten** hinterlegt wird.
@@ -36,3 +34,10 @@ Die Konfiguration kann auf zwei Arten erfolgen:
 <img width="1631"  alt="client-scope1" src="https://github.com/user-attachments/assets/b0dbe9fa-8df7-40e0-a8a1-a2081d25b6cc" />
 
 <img width="1099" alt="client-scope2" src="https://github.com/user-attachments/assets/9d53938a-b7cf-42fb-952f-448eaa69edca" />
+
+# Geschützte Dashboards
+
+Es besteht die Möglichkeit, Dashboards durch einen Login zu schützen.  
+Hierfür können Dashboards so konfiguriert werden, dass sie nur für Benutzer mit bestimmten Rollen sichtbar sind.
+
+Der Redakteur, der ein geschütztes Dashboard anlegt oder bearbeitet, muss selbst über die entsprechende Rolle verfügen.
