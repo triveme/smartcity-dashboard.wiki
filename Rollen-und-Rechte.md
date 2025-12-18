@@ -35,6 +35,12 @@ Die Konfiguration kann auf zwei Arten erfolgen:
 
 <img width="1099" alt="client-scope2" src="https://github.com/user-attachments/assets/9d53938a-b7cf-42fb-952f-448eaa69edca" />
 
+## Mandantenprüfung umgehen
+
+Die Mandantenprüfung kann umgangen werden, in dem man folgende Umgebungsvariable setzt:
+
+**`NEXT_PUBLIC_IGNORE_TENANT_CHECK=true`**
+
 # Geschützte Dashboards
 
 Es besteht die Möglichkeit, Dashboards durch einen Login zu schützen.  
