@@ -33,7 +33,7 @@ Dies ist nötig, damit auch alle Daten für alle Sensoren von der Datenplattform
 Ein Dashboard wird auch wie gewohnt angelegt. In den Panels werden die "Entität URL Param" Widgets normal hinzugefügt.
 
 Der Typ des Dashbaords muss "Entität URL Param" sein.
-<img width="1607" height="805"  src="https://github.com/user-attachments/assets/b819c6ce-024b-43d3-bf8d-cfafdae078af" />
+<img width="1607" src="https://github.com/user-attachments/assets/b819c6ce-024b-43d3-bf8d-cfafdae078af" />
 
 # Button im Sidepanel hinzufügen
 
