@@ -1,1 +1,4 @@
-Welcome to the smartcity-dashboard wiki!
+# Handbuch
+- [Handbuch](01-Handbuch)
+
+# Beschreibung einzelner Funktionen
