@@ -18,28 +18,28 @@ Hinweis: Nicht alle Widgets sind dafür geeignet und vorbereitet.
 
 Grundsätzlich kann ein Widget für die Templatefunktion wie gewohnt konfiguriert werden. Es müssen nur zwei Optionen beachtet werden.
 
-1. Den Haken bei "Entität URL Param aktivieren" setzen. 
+1. Den Haken bei **"Entität URL Param aktivieren"** setzen. 
 <img width="754" src="https://github.com/user-attachments/assets/9062b764-48bf-4810-bf6d-9fa7fb4db56c" />
 
 An dem Vorhandensein des Hakens lässt sich auch erkennen, ob ein Widget dafür geeignet ist.
 
-2. *Alle* Sensoren, für die dieses Dashboard gezeigt werden soll anhaken.
+2. **Alle** Sensoren, für die dieses Dashboard gezeigt werden soll anhaken.
 <img width="2021" src="https://github.com/user-attachments/assets/c56d6c54-ace1-4368-8353-ec3220f47a35" />
 
 Dies ist nötig, damit auch alle Daten für alle Sensoren von der Datenplattform geladen werden. Bei der Anzeige wird nur die Daten eines Sensors angezeigt.
 
 # Dashboard anlegen
 
-Ein Dashboard wird auch wie gewohnt angelegt. In den Panels werden die "Entität URL Param" Widgets normal hinzugefügt.
+Ein Dashboard wird auch wie gewohnt angelegt. In den Panels werden die **"Entität URL Param"** Widgets normal hinzugefügt.
 
-Der Typ des Dashbaords muss "Entität URL Param" sein.
+Der Typ des Dashbaords muss **"Entität URL Param"** sein.
 <img width="1607" src="https://github.com/user-attachments/assets/b819c6ce-024b-43d3-bf8d-cfafdae078af" />
 
 # Button im Sidepanel hinzufügen
 
 Auch eine Vollbild-Karte wird wie gewohnt konfiguriert. 
 
-Um auf das Detail-Dashboard zu verlinken wird zusätzlich ein Button vom Typ "Jumpoff Entity URL Param" angelegt.
+Um auf das Detail-Dashboard zu verlinken wird zusätzlich ein Button vom Typ **"Jumpoff Entity URL Param"** angelegt.
 
 Wichtig hierbei ist die URL des im letzten Schritt angelegten Dashboards.
 
