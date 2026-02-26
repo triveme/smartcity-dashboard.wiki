@@ -27,26 +27,30 @@ Im Anschluss speichern
 
 ## Stageable Chart
 Typ „Stageable Chart“ hinzufügen:
-Minimalwert und Maximalwert festlegen.
-Einheit eintragen.
-Festlegung der „Number of Tiles“ bzw. Anzahl der Felder. Die Anzahl der Felder bestimmt die Stufenwerte, somit auch die Stufenwerte. 
+* Minimalwert und Maximalwert festlegen
+* Einheit eintragen
+* Festlegung der „Number of Tiles“ bzw. Anzahl der Felder. Die Anzahl der Felder bestimmt die Stufenwerte, somit auch die Stufenwerte. 
 **Hinweis:** Es ist zu empfehlen, dass der Anzahl der Felder ein Teiler des Min. & Max Intervalls ist. So werden Dezimalstellen vermieden.
-Es können die Farben (HEX & RGB) der Skale und ihre Grenzwerte in den „Statischen Werten“ hinterlegt werden.
-Den Zahlen und Farben können Interpretative Texte und Icons zugeordnet werden. Diese werden über „Markierungen statische Werte“ definiert. Hier sind die Farben (HEX & RGB) der Texte und Icons sind individualisierbar.
-Über das „Plus“ werden Werte (statisch oder Markierungen) erweitert und über das „Minus“ wieder entfernt.
-Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
-Im Anschluss speichern
+* Es können die Farben (HEX & RGB) der Skale und ihre Grenzwerte in den „Statischen Werten“ hinterlegt werden.
+* Den Zahlen und Farben können Interpretative Texte und Icons zugeordnet werden. Diese werden über „Markierungen statische Werte“ definiert. Hier sind die Farben (HEX & RGB) der Texte und Icons sind individualisierbar.
+* Über das „Plus“ werden Werte (statisch oder Markierungen) erweitert und über das „Minus“ wieder entfernt.
+* Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
+* Im Anschluss speichern
 ![alt](https://private-user-images.githubusercontent.com/191847619/464670119-28145ff2-2b23-4828-aa82-d481fea7476d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzIxMDAxMjAsIm5iZiI6MTc3MjA5OTgyMCwicGF0aCI6Ii8xOTE4NDc2MTkvNDY0NjcwMTE5LTI4MTQ1ZmYyLTJiMjMtNDgyOC1hYTgyLWQ0ODFmZWE3NDc2ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjI2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIyNlQwOTU3MDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ODg3MmFiNzFjZjRiYjZkYTljMzMwOGI5OGJhY2I0MDQxMDFlM2FjODE0NmIyYWYxZGM0ZjFhMzFhNzk2M2NjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.SIQfHrarVOBq8zyFav6YpAKfepD_vUq4B-5MswOxD7w)
 
-Diagrammkomponente III konfigurieren
-image
 
+## Kuchendiagramm
 Komponente „Diagramm auswählen.
 Typ „Kuchendiagramm“ oder "Pie Chart" hinzufügen:
+* Auswahl Bilddownload erlauben?
+* Einheit
+* Radius (Wert zwischen 10 und 80)
 Möglichkeit, ob ein Bilddownload zugelassen wird über das Setzen des entsprechenden Häkchens.
 Alle Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
 Der Stageable Chart benötigt eine Query Konfiguration
 Im Anschluss speichern
+![alt](https://private-user-images.githubusercontent.com/191847619/464688081-4a3cce1d-1b23-4da6-ad83-64ef3cb3f86f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzIxMDg4MzIsIm5iZiI6MTc3MjEwODUzMiwicGF0aCI6Ii8xOTE4NDc2MTkvNDY0Njg4MDgxLTRhM2NjZTFkLTFiMjMtNGRhNi1hZDgzLTY0ZWYzY2IzZjg2Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjI2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIyNlQxMjIyMTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kZDk0OTc0NTQ1OTliM2RlMTNlN2ZhMjJkMzFjNGU2YjcyZjk3ZDMwMmIwZjQyNTNmMWE3ZDVhZTNjNTA0NDJlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.RTGXhPG3IFYpfm6B5Tg6Xz8y7Tm5FaOP7kitoNeCZF0)
+
 Diagrammkomponente IV konfigurieren
 image
 
