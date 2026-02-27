@@ -90,3 +90,15 @@ Typ Messung hinzufügen:
 Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
 * Das Diagramm „Messungen“ benötigt eine Query Konfiguration
 * Im Anschluss speichern
+
+## Tabelle
+Festlegung der Farbe für: 
+* Schrift 
+* Kopfzeile
+* ungerade Zeilenfarbe
+* Gerade Zeilenfarbe
+
+Bei der Auswahl Tabelle (verknüpft) kann noch eine Highlight Farbe ausgewählt werden.
+![alt](https://github.com/user-attachments/assets/bff22bcb-34c6-49e6-8eee-5153216666b6)
+
+
