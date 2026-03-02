@@ -59,7 +59,7 @@ Balkendiagramm
 * Anzahl Dezimalstellen
 * Möglichkeit die Datumsanzeige der X-Achse einzustellen (Standard, nur Jahr, nur Monat (Jahr bei Jahreswechsel))
 * Möglichkeit der Aktivierung einer Legende über das Setzen des entsprechenden Hakens. Die Legende erscheint oberhalb des Diagramms. Elemente der Legende können durch klicken aktiviert und deaktiviert werden, so dass ein gezielter Vergleich einzelner Wertereihen möglich ist.
-* Möglichkeit der Aktivierung eines Filters über das Setzen des entsprechenden Hakens. Der Filter zieht sich seine Elemente aus den Sensorattributen. So könne verschieden Attribute eines Sensors über mehrere Standorte verglichen werden. Diese werden in der Query Konfiguration ausgewählt.
+* Möglichkeit der Aktivierung eines Filters über das Setzen des entsprechenden Hakens. Der Filter zieht sich seine Elemente aus den Sensorattributen. So könne verschieden Attribute eines Sensors über mehrere Standorte verglichen werden. Diese werden in der Datenquelle ausgewählt.
 * Möglichkeit, ob ein Bilddownload zugelassen wird über das Setzen des entsprechenden Häkchens.
 * Möglichkeit der Aktivierung eines Zooms über das Setzen des entsprechenden Hakens.
 * Möglichkeit der Skalierung der Y-Achse über das Setzen des entsprechenden Hakens. So kann ein Minimalwert und ein Maximalwert eingetragen werden.
@@ -74,7 +74,7 @@ Balkendiagramm
 > * Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens.
 * Es können Grenzwertlinien als statische Werte hinzugefügt werden. Deren Farben (HEX & RGB) sind individualisierbar.
 * Über das „Plus“ werden statische Werte erweitert und über das „Minus“ wieder entfernt.
-* Das Linien- und Balkendiagramm benötigen eine Query Konfiguration
+* Das Linien- und Balkendiagramm benötigen eine Datenquelle
 * Im Anschluss speichern
 
 ## Messung
@@ -88,7 +88,7 @@ Typ Messung hinzufügen:
 
 
 Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
-* Das Diagramm „Messungen“ benötigt eine Query Konfiguration
+* Das Diagramm „Messungen“ benötigt eine Datenquelle
 * Im Anschluss speichern
 
 ## Tabelle
@@ -97,6 +97,7 @@ Festlegung der Farbe für:
 * Kopfzeile
 * ungerade Zeilenfarbe
 * Gerade Zeilenfarbe
+* Die Tabelle benötigt eine Datenquelle
 
 Bei der Auswahl Tabelle (verknüpft) kann noch eine Highlight Farbe ausgewählt werden.
 ![alt](https://github.com/user-attachments/assets/bff22bcb-34c6-49e6-8eee-5153216666b6)
