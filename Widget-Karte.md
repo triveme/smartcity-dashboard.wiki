@@ -5,9 +5,7 @@ Unter der Kategorie Karte können folgende Typen verwendet werden:
 * GeoJSON
 * GeoJSON
 * Eigene Karte
-![image](https://github.com/user-attachments/assets/ad3ff4cc-222d-4a39-9425-558231bdaa46)
 
-![image](https://github.com/user-attachments/assets/7681b50c-2d74-4aa6-9704-fb3b50181a23)
 
 - Komponente **„Karte"** auswählen.
 - Karten Typ: **"Kombinierte Karte"**: 
@@ -51,3 +49,7 @@ Für die Kartenansicht definiert werden
   * Latitude
   * Longitude
 - Im Anschluss speichern
+
+![image](https://github.com/user-attachments/assets/ad3ff4cc-222d-4a39-9425-558231bdaa46)
+
+![image](https://github.com/user-attachments/assets/7681b50c-2d74-4aa6-9704-fb3b50181a23)
