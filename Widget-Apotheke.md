@@ -1,4 +1,4 @@
-Das Apotheken-Notdienst Widget zeigt die Apotheken an die Notdienst haben. Name, Adresse, Telefonnummer und Notdienstzeiten werden dargestellt.
+Das Apotheken‑Notdienst‑Widget zeigt alle Apotheken an, die Notdienst haben. Es stellt den Namen, die Adresse, die Telefonnummer sowie die jeweiligen Notdienstzeiten übersichtlich dar.
 Folgende Einstellungen können getätigt werden:
 - Postleitzahl
 - Benutzername
