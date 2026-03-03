@@ -15,6 +15,7 @@ Module sind Funktionen die aus mehreren Teilen wie Datenplattform, Widget und Da
 - [Modul Template‐Dashboards für Sensormassen](https://github.com/triveme/smartcity-dashboard/wiki/Modul-Template%E2%80%90Dashboards-f%C3%BCr-Sensormassen)
 
 ## Widgets
+- [Widget Apotheke](https://github.com/triveme/smartcity-dashboard/wiki/Widget-Apotheke)
 - [Widget Bild](https://github.com/triveme/smartcity-dashboard/wiki/Widget-Bild)
 - [Widget Diagramm](https://github.com/triveme/smartcity-dashboard/wiki/Widget-Diagramm)
 - [Widget iFrame](https://github.com/triveme/smartcity-dashboard/wiki/Widget-iFrame)
