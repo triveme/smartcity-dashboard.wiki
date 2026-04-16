@@ -34,7 +34,7 @@ Typ „Stageable Chart“ hinzufügen:
 * Über das „Plus“ werden Werte (statisch oder Markierungen) erweitert und über das „Minus“ wieder entfernt.
 * Weitere Gestaltungselemente wurden übergeordnet für das ganze Dashboards eingetragen (Siehe Kapitel XX)
 * Im Anschluss speichern
-![alt](https://private-user-images.githubusercontent.com/191847619/464670119-28145ff2-2b23-4828-aa82-d481fea7476d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzIxMDAxMjAsIm5iZiI6MTc3MjA5OTgyMCwicGF0aCI6Ii8xOTE4NDc2MTkvNDY0NjcwMTE5LTI4MTQ1ZmYyLTJiMjMtNDgyOC1hYTgyLWQ0ODFmZWE3NDc2ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjI2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIyNlQwOTU3MDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ODg3MmFiNzFjZjRiYjZkYTljMzMwOGI5OGJhY2I0MDQxMDFlM2FjODE0NmIyYWYxZGM0ZjFhMzFhNzk2M2NjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.SIQfHrarVOBq8zyFav6YpAKfepD_vUq4B-5MswOxD7w)
+![alt](https://github.com/user-attachments/assets/28145ff2-2b23-4828-aa82-d481fea7476d)
 
 
 ## Kuchendiagramm "Pie Chart"
