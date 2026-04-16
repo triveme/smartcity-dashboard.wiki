@@ -75,11 +75,12 @@ Balkendiagramm
    * Möglichkeit der Aktivierung einer gestapelten Farbgebung zwischen Linien über das Setzen des entsprechenden Hakens.
       ![image](https://github.com/user-attachments/assets/b31bf388-5638-4407-9ebb-84dab781331d)
 
-### BESONDERHEITEN BALKENDIAGRAMM:
+* BESONDERHEITEN BALKENDIAGRAMM:
 
-* Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens.
-* Es können Grenzwertlinien als statische Werte hinzugefügt werden. Deren Farben (HEX & RGB) sind individualisierbar.
-* Über das „Plus“ werden statische Werte erweitert und über das „Minus“ wieder entfernt.
+   * Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens.
+   * Es können Grenzwertlinien als statische Werte hinzugefügt werden. Deren Farben (HEX & RGB) sind individualisierbar.
+   * Über das „Plus“ werden statische Werte erweitert und über das „Minus“ wieder entfernt.
+
 * Das Linien- und Balkendiagramm benötigen eine Datenquelle
 * Im Anschluss speichern
 
