@@ -77,7 +77,7 @@ Balkendiagramm
 
 ### BESONDERHEITEN BALKENDIAGRAMM:
 
-> * Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens.
+* Möglichkeit der Umstellung der nebeneinander angeordneten Balken zu gestapelten Balken durch das Setzen des entsprechenden Hakens.
 * Es können Grenzwertlinien als statische Werte hinzugefügt werden. Deren Farben (HEX & RGB) sind individualisierbar.
 * Über das „Plus“ werden statische Werte erweitert und über das „Minus“ wieder entfernt.
 * Das Linien- und Balkendiagramm benötigen eine Datenquelle
