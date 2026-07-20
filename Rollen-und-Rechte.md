@@ -1,5 +1,7 @@
 Das Nutzer- und Rollenmanagement sowie der Login des Smart City Dashboards erfolgen über **Keycloak**.
 
+<img width="1112" alt="Admin-Rollen" src="https://github.com/user-attachments/assets/15645ef7-6880-4876-aede-7ab76ab148bc" />
+
 # Adminbereich
 
 Für den Adminbereich sind zwei Rollen definiert:
@@ -12,9 +14,18 @@ Für den Adminbereich sind zwei Rollen definiert:
 - **`scs-super-admin`**  
   Diese Rolle verfügt über erweiterte administrative Rechte. Zusätzlich zu den Funktionen des `scs-admin` darf ein Super-Admin:
   - die Farbgestaltung des Dashboards konfigurieren  
-  - Einstellungen der Datenplattform vornehmen  
+  - Einstellungen der Datenplattform vornehmen
 
-<img width="1112" alt="Admin-Rollen" src="https://github.com/user-attachments/assets/15645ef7-6880-4876-aede-7ab76ab148bc" />
+# Module & Features
+
+Manche Module oder Features benötigen zusätzliche Rollen
+
+- **`scs-project-admin`**
+  Diese Rolle wird für Projekt-Administratoren im [Module Bau- & Verkehrsprojekte](https://github.com/triveme/smartcity-dashboard/wiki/Modul-Bau%E2%80%90-und-Verkehrsprojekte) benötigt
+
+
+
+
 
 # Mandantenzuordnung
 
