@@ -29,3 +29,4 @@ Module sind Funktionen die aus mehreren Teilen wie Datenplattform, Widget und Da
 - [Widget Wert](https://github.com/triveme/smartcity-dashboard/wiki/Widget-Wert)
 - [Widget Wert‐zu‐Bild](https://github.com/triveme/smartcity-dashboard/wiki/Widget-Wert%E2%80%90zu%E2%80%90Bild)
 - [Widget Wetterwarnungen](https://github.com/triveme/smartcity-dashboard/wiki/Widget-Wetterwarnungen)
+- [Widget Belegungskalender](https://github.com/triveme/smartcity-dashboard/wiki/Widget-Belegungskalender)
