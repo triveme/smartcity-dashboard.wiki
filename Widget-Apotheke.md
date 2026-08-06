@@ -19,6 +19,7 @@ Nach erfolgreicher Beantragung erhalten Sie die erforderlichen Zugangsdaten (Ben
 * Klicken Sie auf Neues Widget erstellen.
 
 **2. Widget Wizard ausfüllen**
+
 Erfassen Sie im Wizard die allgemeinen Informationen für das Widget:
 * Name
 * Beschreibung
