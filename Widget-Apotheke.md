@@ -7,14 +7,14 @@ Mit dem Widget Apotheke können Bürgerinnen und Bürger schnell und einfach Apo
 
 Dadurch erhalten Nutzer jederzeit einen schnellen Überblick über die nächstgelegenen diensthabenden Apotheken.
 
-# Wichtig
+## Wichtig
 Um die Notdienstdaten im Widget nutzen zu können, ist ein Zugang zur Schnittstelle von aponet.de erforderlich. Dieser Zugang muss vorab bei **aponet.de** beantragt werden. Hierfür steht das Kontaktformular auf der Website zur Verfügung. Für die Nutzung der Schnittstelle können Kosten anfallen. Weitere Informationen zu den Konditionen erhalten Sie direkt beim Anbieter. Die Kontaktaufnahme erfolgt über die Seite [Kontakt | aponet.de](https://www.aponet.de/kontakt-1).
 Nach erfolgreicher Beantragung erhalten Sie die erforderlichen Zugangsdaten (Benutzername und gegebenenfalls ein Passwort). Diese können anschließend im Widget hinterlegt werden.
 
-So erstellen Sie ein Apotheken-Widget:
-Vorgehensweise
+## So erstellen Sie ein Apotheken-Widget
+**Vorgehensweise**
 1. Neues Widget erstellen
-*>  Wechseln Sie in den Bereich Widgets.
+* Wechseln Sie in den Bereich Widgets.
 * Klicken Sie auf Neues Widget erstellen.
 2. Widget Wizard ausfüllen 
 Erfassen Sie im Wizard die allgemeinen Informationen für das Widget:
