@@ -14,6 +14,7 @@ Nach erfolgreicher Beantragung erhalten Sie die erforderlichen Zugangsdaten (Ben
 
 ## So erstellen Sie ein Apotheken-Widget
 **Vorgehensweise**
+
 **1. Neues Widget erstellen**
 * Wechseln Sie in den Bereich Widgets.
 * Klicken Sie auf Neues Widget erstellen.
@@ -39,6 +40,7 @@ Erfassen Sie im Wizard die allgemeinen Informationen für das Widget:
 * Klicken Sie auf Speichern.
 
 **5. Widget auf einer Dashboardseite einbinden**
+
 Damit das Widget sichtbar wird, muss es einer Dashboardseite zugeordnet werden:
 * Wechseln Sie in den Bereich Dashboardseiten.
 * Öffnen Sie die gewünschte Dashboardseite.
