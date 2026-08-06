@@ -9,7 +9,7 @@ Dadurch erhalten Nutzer jederzeit einen schnellen Überblick über die nächstge
 
 ## Wichtig
 Um die Notdienstdaten im Widget nutzen zu können, ist ein Zugang zur Schnittstelle von aponet.de erforderlich. Dieser Zugang muss vorab bei **aponet.de** beantragt werden. Hierfür steht das Kontaktformular auf der Website zur Verfügung. Für die Nutzung der Schnittstelle können Kosten anfallen. Weitere Informationen zu den Konditionen erhalten Sie direkt beim Anbieter. Die Kontaktaufnahme erfolgt über die Seite [Kontakt | aponet.de](https://www.aponet.de/kontakt-1).
-target="_blank" (<a href="[URL](https://www.aponet.de/kontakt-1)" target="_blank">Kontakt | aponet.de</a>)
+<a href="https://www.aponet.de/kontakt-1" target="_blank">Kontakt | aponet.de</a>
 Nach erfolgreicher Beantragung erhalten Sie die erforderlichen Zugangsdaten (Benutzername und gegebenenfalls ein Passwort). Diese können anschließend im Widget hinterlegt werden.
 
 ## So erstellen Sie ein Apotheken-Widget
