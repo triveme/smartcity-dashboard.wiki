@@ -19,7 +19,7 @@ Erfassen Sie im Wizard die allgemeinen Informationen für das Widget:
 
 **3. Komponente auswählen**
 * Wechseln Sie zur Widget-Konfiguration.
-* Wählen Sie als Komponente iFrame aus.
+* Wählen Sie als Komponente **iFrame** aus.
 
 **4. URL hinterlegenn**
 * Tragen Sie die vollständige URL der einzubindenden Webseite oder Anwendung ein.
