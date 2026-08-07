@@ -1,6 +1,6 @@
 Mit dem Widget **iFrame** können externe Webseiten oder Anwendungen direkt in das Dashboard eingebunden werden. So können beispielsweise Starkregensimulationskarten, Fahrgastinformationssysteme oder andere Fachanwendungen angezeigt und innerhalb des Dashboards genutzt werden, ohne die Anwendung wechseln zu müssen.
 
-## So erstellen Sie ein Apotheken-Widget
+## So erstellen Sie ein iFrame-Widget
 **Vorgehensweise**
 
 **1. Neues Widget erstellen**
