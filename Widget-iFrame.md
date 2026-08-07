@@ -32,7 +32,7 @@ Damit das Widget sichtbar wird, muss es einer Dashboardseite zugeordnet werden:
 * Öffnen Sie die gewünschte Dashboardseite.
 * Fügen Sie bei Bedarf ein neues Panel hinzu.
 * Wählen Sie im Panel die Option Widget hinzufügen.
-* Wählen Sie das zuvor erstellte Apotheken-Widget aus und speichern Sie die Änderungen.
+* Wählen Sie das zuvor erstellte iFrame-Widget aus und speichern Sie die Änderungen.
 
 
 ![image](https://github.com/user-attachments/assets/1feb8033-cc2f-4e98-9789-b77d0962dd49)
