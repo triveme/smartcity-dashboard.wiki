@@ -17,6 +17,7 @@ Um Wetterwarnungen auf einem Dashboard darzustellen, sind folgende Schritte erfo
 Erst nach Abschluss dieser Schritte werden die aktuellen Wetterwarnungen auf dem Dashboard angezeigt.
 
 **Voraussetzungen für die Nutzung**
+
 Für die Anzeige von Wetterwarnungen müssen die entsprechenden Wetterdaten in einer NGSI-fähigen Datenplattform bereitgestellt werden. Die Daten werden dabei in der Regel durch den Deutschen Wetterdienst (DWD) zur Verfügung gestellt und müssen in die angebundene Datenplattform integriert sein.
 Das Widget kann nur verwendet werden, wenn eine Datenplattform vorhanden ist, die die Wetterwarnungsdaten des Deutschen Wetterdienstes bereitstellt. Sollte die Datenquelle noch nicht verfügbar sein oder Fragen zur Einrichtung bestehen, wenden Sie sich bitte an Ihren Datenplattformanbieter oder Systemadministrator.
 
@@ -44,15 +45,8 @@ Erfassen Sie im Wizard die allgemeinen Informationen für das Widget:
 **4. Konfiguration**
 * Datenplattform auswählen
 * Aktualisierungs-Intervall (in Sekunden) einstellen
-* Wert Rundung aktivieren (falls gewünscht)
-* > Rundungsmodus auswählen
-* > Schritt
-* Meldung von Schwellenwertüberschreitungen aktivieren (falls gewünscht
-* > Meldungsname
-* > Auslösender Sensorwert
-* > Trigger auswählen
-* > Empfangende E-Mail-Adressen eintragen
-* > E-Mail-Text 
+* Wert Rundung aktivieren (Rundungsmodus auswählen und Schritt)
+* Meldung von Schwellenwertüberschreitungen aktivieren (Meldungsname, Auslösender Sensorwert, Trigger auswählen,Empfangende E-Mail-Adressen eintragen, E-Mail-Text)
 * Klicken Sie auf Speichern.
 
 **5. Widget auf einer Dashboardseite einbinden**
